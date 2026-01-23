@@ -14,13 +14,6 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: rma_reason
-#: model_terms:ir.ui.view,arch_db:rma_reason.res_config_settings_form_view
-msgid ""
-"<span class=\"fa fa-lg fa-building-o\" title=\"Values set here are company-"
-"specific.\" groups=\"base.group_multi_company\"/>"
-msgstr ""
-
-#. module: rma_reason
 #: model_terms:ir.ui.view,arch_db:rma_reason.portal_rma_page
 msgid "<strong>Reason</strong>"
 msgstr ""
@@ -143,14 +136,14 @@ msgid "RMA Reason"
 msgstr ""
 
 #. module: rma_reason
-#: model:ir.actions.act_window,name:rma_reason.rma_reason_act_window
-#: model:ir.ui.menu,name:rma_reason.rma_reason_menu
-msgid "RMA Reasons"
+#: model:ir.model.fields,field_description:rma_reason.field_rma__reason_id
+msgid "Reason"
 msgstr ""
 
 #. module: rma_reason
-#: model:ir.model.fields,field_description:rma_reason.field_rma__reason_id
-msgid "Reason"
+#: model:ir.actions.act_window,name:rma_reason.rma_reason_act_window
+#: model:ir.ui.menu,name:rma_reason.rma_reason_menu
+msgid "Reasons"
 msgstr ""
 
 #. module: rma_reason
@@ -209,6 +202,11 @@ msgstr ""
 #. module: rma_reason
 #: model:rma.reason,name:rma_reason.rma_reason_unwanted_changed_mind
 msgid "Unwanted/Changed Mind"
+msgstr ""
+
+#. module: rma_reason
+#: model_terms:ir.ui.view,arch_db:rma_reason.res_config_settings_form_view
+msgid "Values set here are company-specific."
 msgstr ""
 
 #. module: rma_reason
