@@ -472,3 +472,35 @@ class TestRMALot(BaseCommon):
         rma_lot_b.lot_id = lot_b
         wizard.action_deliver()
         self.assertEqual(rma_lot_b.state, "waiting_return")
+
+    def test_change_lot_befere_reception(self):
+        self.product.tracking = "serial"
+        self.operation.action_create_delivery = "manual_after_receipt"
+        lot_a = self.env["stock.lot"].create(
+            {"name": "lot-a", "product_id": self.product.id}
+        )
+        self.env["stock.quant"]._update_available_quantity(
+            self.product, self.stock_location, 1, lot_id=lot_a
+        )
+        lot_b = self.env["stock.lot"].create(
+            {"name": "lot-b", "product_id": self.product.id}
+        )
+        # create picking
+        picking = self._create_picking([(self.product.id, 1, lot_a.id)])
+        picking.action_confirm()
+        picking.action_assign()
+        picking.button_validate()
+        # create rma
+        return_wizard = self.create_return_wiz(picking)
+        return_wizard.create_rma = True
+        return_wizard.rma_operation_id = self.operation
+        return_wizard.action_create_returns()
+        rma = picking.move_ids.rma_ids
+        self.assertEqual(rma.lot_id, lot_a)
+        self.assertEqual(rma.product_uom_qty, 1)
+        self.assertEqual(rma.reception_move_id.restrict_lot_id, lot_a)
+        reception_picking_rma = rma.reception_move_id.picking_id
+        self.assertEqual(reception_picking_rma.state, "assigned")
+        rma.lot_id = lot_b
+        self.assertEqual(rma.product_uom_qty, 1)
+        self.assertEqual(rma.reception_move_id.restrict_lot_id, lot_a)
