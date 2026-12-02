@@ -40,6 +40,10 @@ class Rma(models.Model):
                 smls = record.move_id.move_line_ids.filtered(
                     lambda x, lot=record.lot_id: x.lot_id == lot
                 )
+                if not smls:
+                    # Another lot has been set without the reception being done; we did
+                    # not change the quantity (to 0)
+                    continue
                 record.product_uom_qty = sum(smls.mapped("quantity"))
             elif record.product_tracking == "serial":
                 record.product_uom_qty = 1
