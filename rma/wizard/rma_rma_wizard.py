@@ -35,9 +35,12 @@ class RmaRmaWizard(models.TransientModel):
         }
 
     def create_rma(self):
-        rma = self.rma_id
-        delivery_moves = rma.sudo().delivery_move_ids.filtered(
-            lambda x: x.state == "done"
+        rma = self.rma_id.sudo()
+        location_final = rma._get_location_final()
+        delivery_moves = rma._get_delivery_moves().filtered(
+            lambda x: x.location_dest_id == location_final
+            and x.state == "done"
+            and not x.returned_move_ids
         )
         pickings = delivery_moves.picking_id.filtered(lambda x: x.state == "done")
         picking = fields.first(pickings)
