@@ -12,20 +12,16 @@ class SaleOrderLine(models.Model):
 
     def _get_qty_done_by_product_lot(self, moves):
         res = defaultdict(float)
-        for group in self.env["stock.move.line"].read_group(
+        for product, lot, quantity in self.env["stock.move.line"]._read_group(
             [
                 ("move_id", "in", moves.ids),
                 ("state", "=", "done"),
-                ("move_id.scrapped", "=", False),
+                ("move_id.scrap_id", "=", False),
             ],
-            ["quantity:sum"],
-            ["product_id", "lot_id"],
-            lazy=False,
+            groupby=["product_id", "lot_id"],
+            aggregates=["quantity:sum"],
         ):
-            lot_id = group.get("lot_id")[0] if group.get("lot_id") else False
-            product_id = group.get("product_id")[0]
-            quantity = group.get("quantity")
-            res[(product_id, lot_id)] += quantity
+            res[(product.id, lot.id)] += quantity
         return res
 
     def prepare_sale_rma_data(self):
