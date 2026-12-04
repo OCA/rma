@@ -1,5 +1,6 @@
 # Copyright 2025 ACSONE SA/NV
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+from odoo import Command
 
 from odoo.addons.rma.tests.test_rma import TestRma as TestRmaBase
 
@@ -7,7 +8,7 @@ from odoo.addons.rma.tests.test_rma import TestRma as TestRmaBase
 class TestRma(TestRmaBase):
     @classmethod
     def setUpClass(cls):
-        res = super().setUpClass()
+        super().setUpClass()
         cls.rma_operation_allowed_for_reason = cls.env["rma.operation"].create(
             {"name": "Allowed"}
         )
@@ -17,10 +18,11 @@ class TestRma(TestRmaBase):
         cls.rma_reason = cls.env["rma.reason"].create(
             {
                 "name": "Reason",
-                "allowed_operation_ids": [(4, cls.rma_operation_allowed_for_reason.id)],
+                "allowed_operation_ids": [
+                    Command.link(cls.rma_operation_allowed_for_reason.id)
+                ],
             }
         )
-        return res
 
     def test_allowed_operations_on_rma(self):
         rma = self._create_rma(partner=self.partner, product=self.product)
@@ -63,7 +65,7 @@ class TestRma(TestRmaBase):
                 "picking_id": picking.id,
                 "create_rma": True,
                 "product_return_moves": [
-                    (0, 0, {"product_id": picking.move_ids[0].product_id.id})
+                    Command.create({"product_id": picking.move_ids[0].product_id.id})
                 ],
             }
         )

@@ -5,14 +5,15 @@
 
 {
     "name": "Rma Reason",
-    "version": "18.0.1.2.0",
+    "version": "19.0.1.0.0",
     "license": "AGPL-3",
     "author": "Raumschmiede GmbH,BCIM,ACSONE SA/NV,Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/rma",
     "depends": ["rma"],
     "maintainers": ["sbejaoui"],
     "data": [
-        "security/rma_reason.xml",
+        "security/ir.model.access.csv",
+        "security/rma_reason_security.xml",
         "views/rma.xml",
         "views/rma_reason.xml",
         "views/res_config_settings.xml",

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+rma_reason_access_rma_user,rma.reason access rma user,model_rma_reason,rma.rma_group_user_own,1,0,0,0
+rma_reason_access_rma_manager,rma.reason access rma manager,model_rma_reason,rma.rma_group_manager,1,1,1,1

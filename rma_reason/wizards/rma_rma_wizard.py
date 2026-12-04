@@ -11,7 +11,6 @@ class RmaRmaWizard(models.TransientModel):
     operation_id = fields.Many2one(domain="domain_operation_id")
     reason_id = fields.Many2one(
         comodel_name="rma.reason",
-        string="Reason",
     )
 
     @api.model
