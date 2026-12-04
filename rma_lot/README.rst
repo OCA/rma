@@ -86,8 +86,11 @@ Authors
 Contributors
 ------------
 
-- Jacques-Etienne Baudoux - BCIM je@bcim.be
-- Souheil Bejaoui - ACSONE SA/NV souheil.bejaoui@acsone.eu
+-  Jacques-Etienne Baudoux - BCIM je@bcim.be
+-  Souheil Bejaoui - ACSONE SA/NV souheil.bejaoui@acsone.eu
+-  `Tecnativa <https://www.tecnativa.com>`__:
+
+   -  Sergio Teruel
 
 Maintainers
 -----------
