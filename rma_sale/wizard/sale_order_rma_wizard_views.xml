@@ -24,10 +24,11 @@
                                 groups="uom.group_uom"
                                 options="{'no_create': True}"
                             />
+                            <field name="allowed_picking_ids" column_invisible="1" />
                             <field
                                 name="picking_id"
                                 options="{'no_create': True}"
-                                required="1"
+                                required="allowed_picking_ids"
                             />
                             <field name="operation_id" required="quantity>0" />
                             <field
