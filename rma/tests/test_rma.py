@@ -234,6 +234,7 @@ class TestRmaCase(TestRma):
         self.assertTrue(warehouse.rma_out_route_id)
 
     def test_rma_replace_pick_ship(self):
+        self.company.rma_new_rma_button_from_rma = True
         self.warehouse.write({"delivery_steps": "pick_ship"})
         rma = self._create_rma(self.partner, self.product, 1, self.rma_loc)
         rma.action_confirm()
@@ -256,6 +257,18 @@ class TestRmaCase(TestRma):
         next_transfer = out_picking._get_next_transfers()
         self.assertEqual(next_transfer.picking_type_id, self.warehouse.out_type_id)
         self.assertEqual(rma.delivery_picking_count, 2)
+        next_transfer.button_validate()
+        self.assertEqual(next_transfer.state, "done")
+        self.assertEqual(rma.state, "replaced")
+        # new rma
+        res = rma.action_create_rma()
+        wizard_form = Form(self.env[res["res_model"]].with_context(**res["context"]))
+        wizard = wizard_form.save()
+        new_rma = wizard.create_rma()
+        self.assertTrue(new_rma)
+        self.assertEqual(new_rma.parent_rma_id, rma)
+        self.assertIn(new_rma, rma.child_rma_ids)
+        self.assertFalse(rma.can_be_new_rma)
 
     def test_rma_replace_pick_pack_ship(self):
         self.warehouse.write({"delivery_steps": "pick_pack_ship"})
@@ -866,6 +879,7 @@ class TestRmaCase(TestRma):
         self.assertEqual(4, len(all_rmas.delivery_move_ids.picking_id))
 
     def test_rma_from_picking_return(self):
+        self.company.rma_new_rma_button_from_rma = True
         # Create a return from a delivery picking
         origin_delivery = self._create_delivery()
         stock_return_picking_form = Form(
@@ -900,6 +914,34 @@ class TestRmaCase(TestRma):
         reception_moves[1].quantity = reception_moves[1].product_uom_qty
         reception.button_validate()
         self.assertEqual(rmas.mapped("state"), ["received"] * 2)
+        # return rmas + create rma from stock.picking.return
+        rma_1 = rmas[0]
+        res = rma_1.action_return()
+        wizard_form = Form(self.env[res["res_model"]].with_context(**res["context"]))
+        wizard = wizard_form.save()
+        wizard.action_deliver()
+        out_picking = rma_1.delivery_move_ids.picking_id
+        out_picking.button_validate()
+        self.assertEqual(out_picking.state, "done")
+        self.assertEqual(rma_1.state, "returned")
+        self.assertTrue(rma_1.can_be_new_rma)
+        stock_return_picking_form = Form(
+            self.env["stock.return.picking"].with_context(
+                active_ids=out_picking.ids,
+                active_id=out_picking.id,
+                active_model=out_picking._name,
+            )
+        )
+        stock_return_picking_form.create_rma = True
+        stock_return_picking_form.rma_operation_id = self.operation
+        return_wizard = stock_return_picking_form.save()
+        res = return_wizard.action_create_returns_all()
+        in_picking = self.env[res["res_model"]].browse(res["res_id"])
+        extra_rma = in_picking.move_ids.rma_receiver_ids
+        self.assertEqual(extra_rma.state, "confirmed")
+        self.assertEqual(extra_rma.parent_rma_id, rma_1)
+        self.assertIn(extra_rma, rma_1.child_rma_ids)
+        self.assertFalse(rma_1.can_be_new_rma)
 
     def test_split(self):
         origin_delivery = self._create_delivery()

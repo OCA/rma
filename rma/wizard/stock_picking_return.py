@@ -53,9 +53,13 @@ class ReturnPickingLine(models.TransientModel):
             "return_product_id": self.return_product_id.id,
         }
         # RMA from RMA compatibility
-        rma = self.move_id.rma_id
+        moves = self.move_id
+        moves._rollup_move_origs_fetch()
+        moves = self.env["stock.move"].browse(moves._rollup_move_origs())
+        rma = moves.filtered("rma_id")[:1].rma_id
         if rma:
             vals.update(
+                parent_rma_id=rma.id,
                 partner_id=rma.partner_id.id,
                 partner_shipping_id=rma.partner_shipping_id.id,
                 partner_invoice_id=rma.partner_invoice_id.id,

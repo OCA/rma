@@ -227,8 +227,6 @@ class Rma(models.Model):
     parent_rma_id = fields.Many2one(
         comodel_name="rma",
         string="Parent RMA",
-        related="move_id.rma_id",
-        store=True,
     )
     child_rma_ids = fields.One2many(
         comodel_name="rma",
