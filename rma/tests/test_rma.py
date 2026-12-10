@@ -740,18 +740,43 @@ class TestRmaCase(TestRma):
     def test_finish_rma(self):
         # Create, confirm and receive an RMA
         rma = self._create_confirm_receive(self.partner, self.product, 10, self.rma_loc)
+        with Form(rma) as rma_form:
+            rma_form.finalization_id = self.finalization_reason_1
+        rma_2 = self._create_confirm_receive(
+            self.partner, self.product, 10, self.rma_loc
+        )
+        wizard = self.env["rma.finalization.wizard"]
+        self.assertFalse(
+            Form(wizard.with_context(active_ids=(rma | rma_2).ids)).finalization_id
+        )
         rma.action_finish()
         finalization_form = Form(
-            self.env["rma.finalization.wizard"].with_context(
+            wizard.with_context(
                 active_ids=rma.ids,
                 rma_finalization_type="replace",
             )
         )
+        self.assertEqual(finalization_form.finalization_id, self.finalization_reason_1)
         finalization_form.finalization_id = self.finalization_reason_2
         finalization_wizard = finalization_form.save()
         finalization_wizard.action_finish()
         self.assertEqual(rma.state, "finished")
         self.assertEqual(rma.finalization_id, self.finalization_reason_2)
+
+    def test_set_finalization_reason_after_refund(self):
+        rma = self._create_confirm_receive(
+            self.partner, self.product, 10, self.rma_loc, self.operation_refund
+        )
+        with Form(rma) as rma_form:
+            rma_form.finalization_id = self.finalization_reason_1
+            rma_form.finalization_note = "Repair quote rejected"
+        rma.action_refund()
+        self.assertEqual(rma.state, "refunded")
+        with Form(rma) as rma_form:
+            rma_form.finalization_id = self.finalization_reason_2
+            rma_form.finalization_note = "Refunded, warranty expired"
+        self.assertEqual(rma.finalization_id, self.finalization_reason_2)
+        self.assertEqual(rma.finalization_note, "Refunded, warranty expired")
 
     def test_mass_return_to_customer(self):
         # Create, confirm and receive rma_1

@@ -77,6 +77,12 @@ class Rma(models.Model):
         ),
         tracking=True,
     )
+    finalization_note = fields.Text(
+        copy=False,
+        tracking=True,
+        groups="base.group_user",
+        help="Final observation about how the RMA was resolved.",
+    )
     company_id = fields.Many2one(
         comodel_name="res.company",
         default=lambda self: self.env.company,
