@@ -595,6 +595,14 @@ msgid "Allow RMA manual finalization"
 msgstr "Erlauben Sie den manuellen Reklamations-Abschluss"
 
 #. module: rma
+#: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
+msgid ""
+"Allow finishing received RMAs manually by choosing a finalization reason. "
+"The reason and a note can also be set on any RMA that is not in draft or "
+"locked."
+msgstr ""
+
+#. module: rma
 #: model:ir.model.fields,help:rma.field_res_config_settings__group_rma_manual_finalization
 msgid "Allow to finish an RMA without returning back a product or refunding"
 msgstr ""
@@ -1114,7 +1122,18 @@ msgid "Extracted from"
 msgstr "Herausgefiltert aus"
 
 #. module: rma
+#: model:ir.model.fields,help:rma.field_rma__finalization_note
+msgid "Final observation about how the RMA was resolved."
+msgstr ""
+
+#. module: rma
+#: model:ir.model.fields,field_description:rma.field_rma__finalization_note
+msgid "Finalization Note"
+msgstr ""
+
+#. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__finalization_id
+#: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Finalization Reason"
 msgstr "Abschlussgrund"
 
@@ -2688,15 +2707,6 @@ msgstr ""
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid ""
-"When the RMA is receive, allow to finsish it manually choosing a "
-"finalization reason."
-msgstr ""
-"Wenn die Reklamation eingegangen ist, schließen Sie den Vorgang manuell ab, "
-"indem Sie einen Grund für den Abschluss auswählen."
-
-#. module: rma
-#: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
-msgid ""
 "When the RMA products are received, send an automatic information email."
 msgstr ""
 "Senden Sie nach Erhalt der Reklamations-Produkte eine automatische "
@@ -2784,6 +2794,13 @@ msgid ""
 msgstr ""
 "{{object.company_id.name}} Ihre Reklamation wurde erfolgreich erstellt (Ref "
 "{{object.name or 'n/a' }})"
+
+#~ msgid ""
+#~ "When the RMA is receive, allow to finsish it manually choosing a "
+#~ "finalization reason."
+#~ msgstr ""
+#~ "Wenn die Reklamation eingegangen ist, schließen Sie den Vorgang manuell "
+#~ "ab, indem Sie einen Grund für den Abschluss auswählen."
 
 #~ msgid "Refunded"
 #~ msgstr "Erstattet"

@@ -505,6 +505,14 @@ msgid "Allow RMA manual finalization"
 msgstr "Permettre la finalisation manuelle de RMA"
 
 #. module: rma
+#: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
+msgid ""
+"Allow finishing received RMAs manually by choosing a finalization reason. "
+"The reason and a note can also be set on any RMA that is not in draft or "
+"locked."
+msgstr ""
+
+#. module: rma
 #: model:ir.model.fields,help:rma.field_res_config_settings__group_rma_manual_finalization
 msgid "Allow to finish an RMA without returning back a product or refunding"
 msgstr "Permettre de terminer un RMA sans renvoyer un produit ou le rembourser"
@@ -1013,7 +1021,18 @@ msgid "Extracted from"
 msgstr "Extrait de"
 
 #. module: rma
+#: model:ir.model.fields,help:rma.field_rma__finalization_note
+msgid "Final observation about how the RMA was resolved."
+msgstr ""
+
+#. module: rma
+#: model:ir.model.fields,field_description:rma.field_rma__finalization_note
+msgid "Finalization Note"
+msgstr ""
+
+#. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__finalization_id
+#: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Finalization Reason"
 msgstr "Raison de finalisation"
 
@@ -2536,13 +2555,6 @@ msgstr ""
 msgid "When the RMA is confirmed, send an automatic information email."
 msgstr ""
 "Quand la RMA est confirmée, envoyer un email d'information automatique."
-
-#. module: rma
-#: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
-msgid ""
-"When the RMA is receive, allow to finsish it manually choosing a "
-"finalization reason."
-msgstr ""
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
