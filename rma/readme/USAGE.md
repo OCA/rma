@@ -30,6 +30,12 @@ To use this module, you need to:
     advance on *RMA \> Configuration \> Finalization Reasons*. Once the
     RMA is finished, it will be set to that state and the reason will be
     registered.
+7.  With the *RMA Manual Finalization* option enabled, the finalization
+    reason and a note can be set or changed on any RMA that is not in
+    draft or locked, e.g. after refunding or returning it, or to explain
+    why it was cancelled. Both are shown in the RMA list and the RMAs
+    can be filtered and grouped by reason. When finishing an RMA that
+    already has a reason, it is proposed in the finalization wizard.
 
 An RMA can also be created from a return of a delivery order:
 

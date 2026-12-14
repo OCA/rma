@@ -14,6 +14,10 @@
                 <field name="product_id" />
                 <field name="tag_ids" />
                 <field name="partner_id" />
+                <field
+                    name="finalization_id"
+                    groups="rma.group_rma_manual_finalization"
+                />
                 <filter
                     string="Awaiting Action"
                     name="waiting_action"
@@ -87,6 +91,12 @@
                         context="{'group_by':'state'}"
                     />
                     <filter
+                        string="Finalization Reason"
+                        name="finalization_group_by"
+                        context="{'group_by':'finalization_id'}"
+                        groups="rma.group_rma_manual_finalization"
+                    />
+                    <filter
                         string="Date"
                         name="date_group_by"
                         context="{'group_by':'date'}"
@@ -120,6 +130,11 @@
                 <field name="deadline" />
                 <field
                     name="finalization_id"
+                    optional="hide"
+                    groups="rma.group_rma_manual_finalization"
+                />
+                <field
+                    name="finalization_note"
                     optional="hide"
                     groups="rma.group_rma_manual_finalization"
                 />
@@ -391,6 +406,19 @@
                                 name="finalization_id"
                                 readonly="1"
                                 invisible="state != 'finished'"
+                                groups="!rma.group_rma_manual_finalization"
+                            />
+                            <field
+                                name="finalization_id"
+                                readonly="state == 'locked'"
+                                invisible="state == 'draft'"
+                                groups="rma.group_rma_manual_finalization"
+                            />
+                            <field
+                                name="finalization_note"
+                                readonly="state == 'locked'"
+                                invisible="state == 'draft'"
+                                groups="rma.group_rma_manual_finalization"
                             />
                             <field
                                 name="company_id"

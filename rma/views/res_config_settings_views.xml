@@ -8,7 +8,7 @@
                 <app string="RMA" groups="rma.rma_group_manager" name="rma">
                     <block name="rma_operations_block" title="Operations">
                         <setting
-                            help="When the RMA is receive, allow to finsish it manually choosing a finalization reason."
+                            help="Allow finishing received RMAs manually by choosing a finalization reason. The reason and a note can also be set on any RMA that is not in draft or locked."
                         >
                             <field
                                 name="group_rma_manual_finalization"
