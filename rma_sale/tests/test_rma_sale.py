@@ -90,7 +90,10 @@ class TestRmaSale(TestRmaSaleBase):
         # Partner selected
         rma.order_id = self.sale_order
         rma.partner_id = self.partner
+        self.assertEqual(rma.order_id, self.sale_order)
+        rma.partner_id = self.env["res.partner"].create({"name": "Other"})
         self.assertFalse(rma.order_id)
+        rma.partner_id = self.partner
         self.assertEqual(rma.allowed_picking_ids._origin, self.order_out_picking)
         # Order selected
         rma.order_id = self.sale_order
@@ -103,6 +106,23 @@ class TestRmaSale(TestRmaSaleBase):
         rma._onchange_order_id()
         self.assertFalse(rma.product_id)
         self.assertFalse(rma.picking_id)
+
+    def test_order_kept_when_partner_recomputed(self):
+        """Writing back the same customer must not clear the sale order."""
+        rma_vals = {
+            "partner_id": self.partner.id,
+            "order_id": self.sale_order.id,
+            "product_id": self.product_1.id,
+            "product_uom_qty": 1,
+            "location_id": self.sale_order.warehouse_id.rma_loc_id.id,
+            "operation_id": self.operation.id,
+        }
+        rma = self.env["rma"].create(rma_vals)
+        self.assertEqual(rma.order_id, self.sale_order)
+        rma.write({"partner_id": self.partner.id})
+        self.assertEqual(rma.order_id, self.sale_order)
+        rma.partner_id = self.env["res.partner"].create({"name": "Other"})
+        self.assertFalse(rma.order_id)
 
     def test_create_rma_with_so(self):
         rma_vals = {
