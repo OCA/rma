@@ -18,6 +18,13 @@
                     data-hotkey="q"
                 />
             </xpath>
+            <xpath expr="//field[@name='delivered_qty']" position="after">
+                <field
+                    name="repair_status"
+                    readonly="1"
+                    invisible="repair_status == 'no_repair'"
+                />
+            </xpath>
             <xpath expr="//button[@name='action_view_receipt']" position="before">
                 <field name="repair_id" readonly="1" invisible="1" />
                 <button
@@ -31,6 +38,47 @@
                         <span class="o_stat_text">Repair order</span>
                     </div>
                 </button>
+            </xpath>
+        </field>
+    </record>
+    <record id="rma_view_tree" model="ir.ui.view">
+        <field name="name">rma.view.tree - rma_repair</field>
+        <field name="model">rma</field>
+        <field name="inherit_id" ref="rma.rma_view_tree" />
+        <field name="arch" type="xml">
+            <xpath expr="//tree/field[@name='state']" position="before">
+                <field name="repair_status" optional="show" />
+            </xpath>
+        </field>
+    </record>
+    <record id="rma_view_search" model="ir.ui.view">
+        <field name="name">rma.view.search - rma_repair</field>
+        <field name="model">rma</field>
+        <field name="inherit_id" ref="rma.rma_view_search" />
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='received_filter']" position="after">
+                <filter
+                    string="Repaired"
+                    name="repaired_filter"
+                    domain="[('repair_status', '=', 'repaired')]"
+                />
+                <filter
+                    string="In repair"
+                    name="in_repair_filter"
+                    domain="[('repair_status', '=', 'in_repair')]"
+                />
+                <filter
+                    string="To repair"
+                    name="to_repair_filter"
+                    domain="[('repair_status', '=', 'to_repair')]"
+                />
+            </xpath>
+            <xpath expr="//group[@name='group_by']" position="inside">
+                <filter
+                    string="Repair Status"
+                    name="repair_status_group_by"
+                    context="{'group_by': 'repair_status'}"
+                />
             </xpath>
         </field>
     </record>

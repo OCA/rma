@@ -85,6 +85,8 @@ Contributors
 
   - Souheil Bejaoui <souheil.bejaoui@acsone.eu>
 
+- Maxhe2014 286522352@qq.com
+
 Maintainers
 -----------
 
