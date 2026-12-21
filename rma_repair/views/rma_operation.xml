@@ -10,7 +10,7 @@
             <xpath expr="//group[@name='settings']" position="inside">
                 <group>
                     <field name="action_create_repair" />
-
+                    <field name="allow_refund_after_repair" />
                 </group>
                 <group />
             </xpath>

@@ -90,3 +90,65 @@ msgstr ""
 #: model:ir.model,name:rma_repair.model_repair_order
 msgid "Repair Order"
 msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields,field_description:rma_repair.field_rma_operation__allow_refund_after_repair
+msgid "Allow Refund After Repair"
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields,help:rma_repair.field_rma_operation__allow_refund_after_repair
+msgid ""
+"If checked, the RMA can be refunded once its linked repair order is done. "
+"Use it for operations where the repaired product is kept in stock and the "
+"customer is refunded instead of getting the product back."
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields.selection,name:rma_repair.selection__rma__repair_status__in_repair
+#: model_terms:ir.ui.view,arch_db:rma_repair.rma_view_search
+msgid "In repair"
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields.selection,name:rma_repair.selection__rma__repair_status__no_repair
+msgid "No repair"
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields.selection,name:rma_repair.selection__rma__repair_status__repair_cancelled
+msgid "Repair cancelled"
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields,field_description:rma_repair.field_rma__repair_status
+#: model_terms:ir.ui.view,arch_db:rma_repair.rma_view_search
+msgid "Repair Status"
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields,help:rma_repair.field_rma__repair_status
+msgid "Status of the repair order linked to the RMA."
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields.selection,name:rma_repair.selection__rma__repair_status__repaired
+#: model_terms:ir.ui.view,arch_db:rma_repair.rma_view_search
+msgid "Repaired"
+msgstr ""
+
+#. module: rma_repair
+#: model:ir.model.fields.selection,name:rma_repair.selection__rma__repair_status__to_repair
+#: model_terms:ir.ui.view,arch_db:rma_repair.rma_view_search
+msgid "To repair"
+msgstr ""
+
+#. module: rma_repair
+#: model:rma.operation,name:rma.rma_operation_return
+msgid "Repair and return to customer"
+msgstr ""
+
+#. module: rma_repair
+#: model:rma.operation,name:rma_repair.rma_operation_repair_refund
+msgid "Repair, keep in stock and refund"
+msgstr ""

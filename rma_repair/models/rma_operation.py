@@ -17,3 +17,8 @@ class RmaOperation(models.Model):
         string="Repair Action",
         help="Define how the repair action should be handled.",
     )
+    allow_refund_after_repair = fields.Boolean(
+        help="If checked, the RMA can be refunded once its linked repair order "
+        "is done. Use it for operations where the repaired product is kept in "
+        "stock and the customer is refunded instead of getting the product back.",
+    )

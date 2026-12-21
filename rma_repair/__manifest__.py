@@ -3,7 +3,7 @@
 {
     "name": "RMA Repair",
     "summary": "Create a repair order from rma",
-    "version": "17.0.1.0.2",
+    "version": "17.0.1.1.0",
     "category": "RMA",
     "website": "https://github.com/OCA/rma",
     "author": "Antoni Marroig, Odoo Community Association (OCA)",
@@ -12,6 +12,7 @@
     "application": False,
     "installable": True,
     "depends": ["rma_lot", "repair"],
+    "post_init_hook": "post_init_hook",
     "data": [
         "data/rma_operation_data.xml",
         "views/rma_operation.xml",
