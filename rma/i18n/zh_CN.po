@@ -1,367 +1,249 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
-# 	* rma
-#
+#	* rma
+
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 13.0\n"
+"Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2021-03-21 11:46+0000\n"
-"Last-Translator: Dong <dong@freshoo.cn>\n"
-"Language-Team: none\n"
-"Language: zh_CN\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (Simplified)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.3.2\n"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma_team.py:0
 #, python-format
 msgid "%s (copy)"
-msgstr ""
+msgstr "%s（副本）"
 
 #. module: rma
 #: model:ir.actions.report,print_report_name:rma.report_rma_action
 msgid "(object._get_report_base_filename())"
-msgstr ""
+msgstr "(object._get_report_base_filename())"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"<b>E-mail subject:</b> %(subject)s<br/><br/><b>E-mail body:</b><br/>%(body)s"
-msgstr ""
+msgid "<b>E-mail subject:</b> %(subject)s<br/><br/><b>E-mail body:</b><br/>%(body)s"
+msgstr "<b>邮件主题：</b> %(subject)s<br/><br/><b>邮件正文：</b><br/>%(body)s"
 
 #. module: rma
 #: model:mail.template,body_html:rma.mail_template_rma_notification
-msgid ""
-"<div style=\"margin: 0px; padding: 0px;\">\n"
-"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-"                    Dear\n"
-"                    <t t-out=\"object.partner_id.name\"></t>\n"
-"                    <t t-if=\"object.partner_id.parent_id\">\n"
-"                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n"
-"                    </t>\n"
-"                    <br>\n"
-"                    <br>\n"
-"                    Here is the RMA\n"
-"                    <strong>\n"
-"                        <t t-out=\"object.name\"></t>\n"
-"                    </strong>\n"
-"                    from\n"
-"                    <t t-out=\"object.company_id.name\"></t>\n"
-"                    .\n"
-"                    <br>\n"
-"                    <br>\n"
-"                    Do not hesitate to contact us if you have any question.\n"
-"                </p>\n"
-"            </div>\n"
-"        "
-msgstr ""
+msgid "<div style=\"margin: 0px; padding: 0px;\">\n                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n                    Dear\n                    <t t-out=\"object.partner_id.name\"></t>\n                    <t t-if=\"object.partner_id.parent_id\">\n                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n                    </t>\n                    <br>\n                    <br>\n                    Here is the RMA\n                    <strong>\n                        <t t-out=\"object.name\"></t>\n                    </strong>\n                    from\n                    <t t-out=\"object.company_id.name\"></t>\n                    .\n                    <br>\n                    <br>\n                    Do not hesitate to contact us if you have any question.\n                </p>\n            </div>\n        "
+msgstr "<div style=\"margin: 0px; padding: 0px;\">\n                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n                    Dear\n                    <t t-out=\"object.partner_id.name\"></t>\n                    <t t-if=\"object.partner_id.parent_id\">\n                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n                    </t>\n                    <br>\n                    <br>\n                    您有一个 RMA\n                    <strong>\n                        <t t-out=\"object.name\"></t>\n                    </strong>\n                    from\n                    <t t-out=\"object.company_id.name\"></t>\n                    .\n                    <br>\n                    <br>\n                    如有任何疑问，欢迎随时联系我们。\n                </p>\n            </div>\n        "
 
 #. module: rma
 #: model:mail.template,body_html:rma.mail_template_rma_receipt_notification
-msgid ""
-"<div style=\"margin: 0px; padding: 0px;\">\n"
-"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-"                    Dear\n"
-"                    <t t-out=\"object.partner_id.name\"></t>\n"
-"                    <t t-if=\"object.partner_id.parent_id\">\n"
-"                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n"
-"                    </t>\n"
-"                    <br>\n"
-"                    <br>\n"
-"                    The products for your RMA\n"
-"                    <strong>\n"
-"                        <t t-out=\"object.name\"></t>\n"
-"                    </strong>\n"
-"                    from\n"
-"                    <t t-out=\"object.company_id.name\"></t>\n"
-"                    have been received in our warehouse.\n"
-"                    <br>\n"
-"                    <br>\n"
-"                    Do not hesitate to contact us if you have any question.\n"
-"                </p>\n"
-"            </div>\n"
-"        "
-msgstr ""
+msgid "<div style=\"margin: 0px; padding: 0px;\">\n                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n                    Dear\n                    <t t-out=\"object.partner_id.name\"></t>\n                    <t t-if=\"object.partner_id.parent_id\">\n                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n                    </t>\n                    <br>\n                    <br>\n                    The products for your RMA\n                    <strong>\n                        <t t-out=\"object.name\"></t>\n                    </strong>\n                    from\n                    <t t-out=\"object.company_id.name\"></t>\n                    have been received in our warehouse.\n                    <br>\n                    <br>\n                    Do not hesitate to contact us if you have any question.\n                </p>\n            </div>\n        "
+msgstr "<div style=\"margin: 0px; padding: 0px;\">\n                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n                    Dear\n                    <t t-out=\"object.partner_id.name\"></t>\n                    <t t-if=\"object.partner_id.parent_id\">\n                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n                    </t>\n                    <br>\n                    <br>\n                    您的 RMA 产品\n                    <strong>\n                        <t t-out=\"object.name\"></t>\n                    </strong>\n                    from\n                    <t t-out=\"object.company_id.name\"></t>\n                    已到达我司仓库。\n                    <br>\n                    <br>\n                    如有任何疑问，欢迎随时联系我们。\n                </p>\n            </div>\n        "
 
 #. module: rma
 #: model:mail.template,body_html:rma.mail_template_rma_draft_notification
-msgid ""
-"<div style=\"margin: 0px; padding: 0px;\">\n"
-"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-"                    Dear\n"
-"                    <t t-out=\"object.partner_id.name\"></t>\n"
-"                    <t t-if=\"object.partner_id.parent_id\">\n"
-"                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n"
-"                    </t>\n"
-"                    <br>\n"
-"                    <br>\n"
-"                    You've succesfully placed your RMA\n"
-"                    <strong>\n"
-"                        <t t-out=\"object.name\"></t>\n"
-"                    </strong>\n"
-"                    on\n"
-"                    <t t-out=\"object.company_id.name\"></t>\n"
-"                    . Our team will check it and will validate it as soon as "
-"possible.\n"
-"                    <br>\n"
-"                    <br>\n"
-"                    Do not hesitate to contact us if you have any question.\n"
-"                </p>\n"
-"            </div>\n"
-"        "
-msgstr ""
+msgid "<div style=\"margin: 0px; padding: 0px;\">\n                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n                    Dear\n                    <t t-out=\"object.partner_id.name\"></t>\n                    <t t-if=\"object.partner_id.parent_id\">\n                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n                    </t>\n                    <br>\n                    <br>\n                    You've succesfully placed your RMA\n                    <strong>\n                        <t t-out=\"object.name\"></t>\n                    </strong>\n                    on\n                    <t t-out=\"object.company_id.name\"></t>\n                    . Our team will check it and will validate it as soon as possible.\n                    <br>\n                    <br>\n                    Do not hesitate to contact us if you have any question.\n                </p>\n            </div>\n        "
+msgstr "<div style=\"margin: 0px; padding: 0px;\">\n                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n                    Dear\n                    <t t-out=\"object.partner_id.name\"></t>\n                    <t t-if=\"object.partner_id.parent_id\">\n                        <t t-out=\"object.partner_id.parent_id.name\"></t>\n                    </t>\n                    <br>\n                    <br>\n                    您已成功提交 RMA\n                    <strong>\n                        <t t-out=\"object.name\"></t>\n                    </strong>\n                    on\n                    <t t-out=\"object.company_id.name\"></t>\n                    。我们的团队将尽快审核确认。\n                    <br>\n                    <br>\n                    如有任何疑问，欢迎随时联系我们。\n                </p>\n            </div>\n        "
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<i class=\"fa fa-download\" role=\"img\" aria-label=\"Download\" "
-"title=\"Download\"/>"
-msgstr ""
+msgid "<i class=\"fa fa-download\" role=\"img\" aria-label=\"Download\" title=\"Download\"/>"
+msgstr "<i class=\"fa fa-download\" role=\"img\" aria-label=\"下载\" title=\"下载\"/>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<i class=\"fa fa-fw fa-check\"/>\n"
-"                                <b>Paid</b>"
-msgstr ""
+msgid "<i class=\"fa fa-fw fa-check\"/>\n                                <b>Paid</b>"
+msgstr "<i class=\"fa fa-fw fa-check\"/>\n                                <b>已付款</b>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<i class=\"fa fa-fw fa-clock-o\"/>\n"
-"                                <b>Waiting Payment</b>"
-msgstr ""
+msgid "<i class=\"fa fa-fw fa-clock-o\"/>\n                                <b>Waiting Payment</b>"
+msgstr "<i class=\"fa fa-fw fa-clock-o\"/>\n                                <b>等待付款</b>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<i class=\"fa fa-pencil-square-o mr-1\" role=\"img\" aria-label=\"Download\" "
-"title=\"Download\"/>"
-msgstr ""
+msgid "<i class=\"fa fa-pencil-square-o mr-1\" role=\"img\" aria-label=\"Download\" title=\"Download\"/>"
+msgstr "<i class=\"fa fa-pencil-square-o mr-1\" role=\"img\" aria-label=\"下载\" title=\"下载\"/>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<i class=\"fa fa-truck mr-1\" role=\"img\" aria-label=\"Download\" "
-"title=\"Download\"/>"
-msgstr ""
+msgid "<i class=\"fa fa-truck mr-1\" role=\"img\" aria-label=\"Download\" title=\"Download\"/>"
+msgstr "<i class=\"fa fa-truck mr-1\" role=\"img\" aria-label=\"下载\" title=\"下载\"/>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-danger label-text-align\">\n"
-"                                            <i class=\"fa fa-fw fa-times\"/"
-">\n"
-"                                            Cancelled\n"
-"                                        </span>"
-msgstr ""
+msgid "<span class=\"badge badge-danger label-text-align\">\n                                            <i class=\"fa fa-fw fa-times\"/>\n                                            Cancelled\n                                        </span>"
+msgstr "<span class=\"badge badge-danger label-text-align\">\n                                            <i class=\"fa fa-fw fa-times\"/>\n                                            已取消\n                                        </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-danger label-text-align\">\n"
-"                                    <i class=\"fa fa-fw fa-times\"/>\n"
-"                                    Cancelled\n"
-"                                </span>"
-msgstr ""
+msgid "<span class=\"badge badge-danger label-text-align\">\n                                    <i class=\"fa fa-fw fa-times\"/>\n                                    Cancelled\n                                </span>"
+msgstr "<span class=\"badge badge-danger label-text-align\">\n                                    <i class=\"fa fa-fw fa-times\"/>\n                                    已取消\n                                </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-info label-text-align\">\n"
-"                                            <i class=\"fa fa-fw fa-clock-o\"/"
-">\n"
-"                                            Preparation\n"
-"                                        </span>"
-msgstr ""
+msgid "<span class=\"badge badge-info label-text-align\">\n                                            <i class=\"fa fa-fw fa-clock-o\"/>\n                                            Preparation\n                                        </span>"
+msgstr "<span class=\"badge badge-info label-text-align\">\n                                            <i class=\"fa fa-fw fa-clock-o\"/>\n                                            准备中\n                                        </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-info label-text-align\">\n"
-"                                    <i class=\"fa fa-fw fa-clock-o\"/>\n"
-"                                    Preparation\n"
-"                                </span>"
-msgstr ""
+msgid "<span class=\"badge badge-info label-text-align\">\n                                    <i class=\"fa fa-fw fa-clock-o\"/>\n                                    Preparation\n                                </span>"
+msgstr "<span class=\"badge badge-info label-text-align\">\n                                    <i class=\"fa fa-fw fa-clock-o\"/>\n                                    准备中\n                                </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-success label-text-align\">\n"
-"                                            <i class=\"fa fa-fw fa-truck\"/"
-">\n"
-"                                            Shipped\n"
-"                                        </span>"
-msgstr ""
+msgid "<span class=\"badge badge-success label-text-align\">\n                                            <i class=\"fa fa-fw fa-truck\"/>\n                                            Shipped\n                                        </span>"
+msgstr "<span class=\"badge badge-success label-text-align\">\n                                            <i class=\"fa fa-fw fa-truck\"/>\n                                            已发货\n                                        </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-success label-text-align\">\n"
-"                                    <i class=\"fa fa-fw fa-truck\"/>\n"
-"                                    Shipped\n"
-"                                </span>"
-msgstr ""
+msgid "<span class=\"badge badge-success label-text-align\">\n                                    <i class=\"fa fa-fw fa-truck\"/>\n                                    Shipped\n                                </span>"
+msgstr "<span class=\"badge badge-success label-text-align\">\n                                    <i class=\"fa fa-fw fa-truck\"/>\n                                    已发货\n                                </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-warning label-text-align\">\n"
-"                                            <i class=\"fa fa-fw fa-clock-o\"/"
-">\n"
-"                                            Partially Available\n"
-"                                        </span>"
-msgstr ""
+msgid "<span class=\"badge badge-warning label-text-align\">\n                                            <i class=\"fa fa-fw fa-clock-o\"/>\n                                            Partially Available\n                                        </span>"
+msgstr "<span class=\"badge badge-warning label-text-align\">\n                                            <i class=\"fa fa-fw fa-clock-o\"/>\n                                            部分可用\n                                        </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
-msgid ""
-"<span class=\"badge badge-warning label-text-align\">\n"
-"                                    <i class=\"fa fa-fw fa-clock-o\"/>\n"
-"                                    Partially Available\n"
-"                                </span>"
-msgstr ""
+msgid "<span class=\"badge badge-warning label-text-align\">\n                                    <i class=\"fa fa-fw fa-clock-o\"/>\n                                    Partially Available\n                                </span>"
+msgstr "<span class=\"badge badge-warning label-text-align\">\n                                    <i class=\"fa fa-fw fa-clock-o\"/>\n                                    部分可用\n                                </span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 msgid "<span>Awaiting action</span>"
-msgstr ""
+msgstr "<span>待处理</span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 msgid "<span>Draft</span>"
-msgstr ""
+msgstr "<span>草稿</span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 msgid "<span>Processed</span>"
-msgstr ""
+msgstr "<span>已处理</span>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong class=\"d-block mb-1\">Delivery</strong>"
-msgstr ""
+msgstr "<strong class=\"d-block mb-1\">发货</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong class=\"d-block mb-1\">Reception</strong>"
-msgstr ""
+msgstr "<strong class=\"d-block mb-1\">收货</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong class=\"d-block mb-1\">Refund</strong>"
-msgstr ""
+msgstr "<strong class=\"d-block mb-1\">退款</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Customer:</strong>"
-msgstr ""
+msgstr "<strong>客户：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>Date:</strong>"
-msgstr ""
+msgstr "<strong>日期：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>Deadline:</strong>"
-msgstr ""
+msgstr "<strong>截止日期：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Deadline</strong>"
-msgstr ""
+msgstr "<strong>截止日期</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Delivered quantity</strong>"
-msgstr ""
+msgstr "<strong>已交付数量</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Origin delivery</strong>"
-msgstr ""
+msgstr "<strong>原发货单</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>Origin:</strong>"
-msgstr ""
+msgstr "<strong>来源：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Origin</strong>"
-msgstr ""
+msgstr "<strong>来源</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Product</strong>"
-msgstr ""
+msgstr "<strong>产品</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Quantity</strong>"
-msgstr ""
+msgstr "<strong>数量</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>RMA Date</strong>"
-msgstr ""
+msgstr "<strong>RMA 日期</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>RMA Note:</strong>"
-msgstr ""
+msgstr "<strong>RMA 备注：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>Responsible:</strong>"
-msgstr ""
+msgstr "<strong>负责人：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>Shipping Address:</strong>"
-msgstr ""
+msgstr "<strong>交货地址：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "<strong>Shipping address:</strong>"
-msgstr ""
+msgstr "<strong>交货地址：</strong>"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "<strong>State:</strong>"
-msgstr ""
+msgstr "<strong>状态：</strong>"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_defaults
-msgid ""
-"A Python dictionary that will be evaluated to provide default values when "
-"creating new records for this alias."
-msgstr ""
+msgid "A Python dictionary that will be evaluated to provide default values when creating new records for this alias."
+msgstr "当创建别名的新记录时，一个Python字典被提供作为默认值。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_team_view_form
 msgid "Accept Emails From"
-msgstr ""
+msgstr "接收邮件来自"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__access_warning
 msgid "Access warning"
-msgstr ""
+msgstr "访问警告信息"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_needaction
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "所需操作"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_finalization__active
@@ -371,123 +253,123 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_finalization_view_search
 #: model_terms:ir.ui.view,arch_db:rma.rma_tag_view_search
 msgid "Active"
-msgstr ""
+msgstr "已启用"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "活动"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "活动异常标示"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "活动状态"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "活动类型图标"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_id
 msgid "Alias"
-msgstr ""
+msgstr "别名"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_contact
 msgid "Alias Contact Security"
-msgstr ""
+msgstr "安全联系人别名"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_domain_id
 msgid "Alias Domain"
-msgstr ""
+msgstr "别名域"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_domain
 msgid "Alias Domain Name"
-msgstr ""
+msgstr "别名域名"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_full_name
 msgid "Alias Email"
-msgstr ""
+msgstr "电子邮件别名"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_name
 msgid "Alias Name"
-msgstr ""
+msgstr "别名"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_status
 msgid "Alias Status"
-msgstr ""
+msgstr "别名状态"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_status
 msgid "Alias status assessed on the last message received."
-msgstr ""
+msgstr "根据收到的最后一条消息评估别名状态。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_model_id
 msgid "Aliased Model"
-msgstr ""
+msgstr "别名模型"
 
 #. module: rma
 #: model:res.groups,name:rma.group_rma_manual_finalization
 msgid "Allow RMA manual finalization"
-msgstr ""
+msgstr "允许手动完成 RMA"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_config_settings__group_rma_manual_finalization
 msgid "Allow to finish an RMA without returning back a product or refunding"
-msgstr ""
+msgstr "允许在不退回产品或退款的情况下完成 RMA"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_finalization_view_search
 #: model_terms:ir.ui.view,arch_db:rma.rma_tag_view_search
 #: model_terms:ir.ui.view,arch_db:rma.view_rma_finalization_form
 msgid "Archived"
-msgstr ""
+msgstr "已存档"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Are you sure you want to cancel this RMA"
-msgstr ""
+msgstr "确定要取消此 RMA 吗？"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_attachment_count
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "附件计数"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__auto_confirm_reception
 msgid "Auto Confirm Reception"
-msgstr ""
+msgstr "自动确认收货"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_delivery__automatic_after_receipt
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_refund__automatic_after_receipt
 msgid "Automatically After Receipt"
-msgstr ""
+msgstr "收货后自动"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_delivery__automatic_on_confirm
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_receipt__automatic_on_confirm
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_refund__automatic_on_confirm
 msgid "Automatically on Confirm"
-msgstr ""
+msgstr "确认时自动"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_team_view_form
 msgid "Avatar"
-msgstr ""
+msgstr "头像"
 
 #. module: rma
 #. odoo-python
@@ -495,42 +377,42 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 #, python-format
 msgid "Awaiting Action"
-msgstr ""
+msgstr "待处理"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 msgid "Awaiting action"
-msgstr ""
+msgstr "待处理"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__can_be_finished
 msgid "Can Be Finished"
-msgstr ""
+msgstr "可完成"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__can_be_locked
 msgid "Can Be Locked"
-msgstr ""
+msgstr "可锁定"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__can_be_refunded
 msgid "Can Be Refunded"
-msgstr ""
+msgstr "可退款"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__can_be_replaced
 msgid "Can Be Replaced"
-msgstr ""
+msgstr "可替换"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__can_be_returned
 msgid "Can Be Returned"
-msgstr ""
+msgstr "可退货"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__can_be_split
 msgid "Can Be Split"
-msgstr ""
+msgstr "可拆分"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_finalization_wizard_view_form
@@ -538,142 +420,140 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_split_wizard_view_form2
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__cancelled
 msgid "Canceled"
-msgstr ""
+msgstr "已取消"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__uom_category_id
 msgid "Category"
-msgstr ""
+msgstr "类别"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__uom_category_id
 msgid "Category UoM"
-msgstr ""
+msgstr "计量单位类别"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.rma_action
 #: model_terms:ir.actions.act_window,help:rma.rma_team_action
 msgid "Click to add a new RMA."
-msgstr ""
+msgstr "点击添加新 RMA。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Closed"
-msgstr ""
+msgstr "已关闭"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__color
 msgid "Color"
-msgstr ""
+msgstr "颜色"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_tag__color
 msgid "Color Index"
-msgstr ""
+msgstr "颜色指标"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__commercial_partner_id
 msgid "Commercial Entity"
-msgstr ""
+msgstr "商业实体"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "Communication"
-msgstr ""
+msgstr "附言"
 
 #. module: rma
 #: model:ir.model,name:rma.model_res_company
 msgid "Companies"
-msgstr ""
+msgstr "公司"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__company_id
 #: model:ir.model.fields,field_description:rma.field_rma_finalization__company_id
 #: model:ir.model.fields,field_description:rma.field_rma_team__company_id
 msgid "Company"
-msgstr ""
+msgstr "公司"
 
 #. module: rma
 #: model:ir.model,name:rma.model_res_config_settings
 msgid "Config Settings"
-msgstr ""
+msgstr "配置设置"
 
 #. module: rma
 #: model:ir.ui.menu,name:rma.rma_configuration_menu
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 msgid "Configuration"
-msgstr ""
+msgstr "配置"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Confirm"
-msgstr ""
+msgstr "确认"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__confirmed
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Confirmed"
-msgstr ""
+msgstr "已确认"
 
 #. module: rma
 #: model:ir.model,name:rma.model_res_partner
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "Contact"
-msgstr ""
+msgstr "联系人"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__uom_category_id
 #: model:ir.model.fields,help:rma.field_rma_delivery_wizard__uom_category_id
-msgid ""
-"Conversion between Units of Measure can only occur if they belong to the "
-"same category. The conversion will be made based on the ratios."
-msgstr ""
+msgid "Conversion between Units of Measure can only occur if they belong to the same category. The conversion will be made based on the ratios."
+msgstr "仅同类别的计量单位可以互相转换。根据比例进行转换。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__count_rma_awaiting_action
 msgid "Count Rma Awaiting Action"
-msgstr ""
+msgstr "待处理 RMA 数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__count_rma_draft
 msgid "Count Rma Draft"
-msgstr ""
+msgstr "草稿 RMA 数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__count_rma_processed
 msgid "Count Rma Processed"
-msgstr ""
+msgstr "已处理 RMA 数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking__create_rma
 msgid "Create RMAs"
-msgstr ""
+msgstr "创建 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__action_create_receipt
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Create Receipt"
-msgstr ""
+msgstr "创建收货单"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.action_rma_finalization
 msgid "Create a new RMA finalization"
-msgstr ""
+msgstr "新建 RMA 结案"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.rma_dashboard_action
 msgid "Create a new RMA operation"
-msgstr ""
+msgstr "新建 RMA 操作类型"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.action_rma_tag
 msgid "Create a new RMA tag"
-msgstr ""
+msgstr "新建 RMA 标签"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__create_uid
@@ -685,7 +565,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_tag__create_uid
 #: model:ir.model.fields,field_description:rma.field_rma_team__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "创建人"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__create_date
@@ -697,12 +577,12 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_tag__create_date
 #: model:ir.model.fields,field_description:rma.field_rma_team__create_date
 msgid "Created on"
-msgstr ""
+msgstr "创建日期"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_bounced_content
 msgid "Custom Bounced Message"
-msgstr ""
+msgstr "自定义退回消息"
 
 #. module: rma
 #. odoo-python
@@ -710,12 +590,12 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma__partner_id
 #, python-format
 msgid "Customer"
-msgstr ""
+msgstr "客户"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__access_url
 msgid "Customer Portal URL"
-msgstr ""
+msgstr "客户门户网站网址"
 
 #. module: rma
 #. odoo-python
@@ -725,91 +605,91 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 #, python-format
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "Date:"
-msgstr ""
+msgstr "日期："
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__deadline
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Deadline"
-msgstr ""
+msgstr "截止日期"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_defaults
 msgid "Default Values"
-msgstr ""
+msgstr "默认值"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_operation__action_create_delivery
 msgid "Define how the delivery action should be handled."
-msgstr ""
+msgstr "定义发货操作的处理方式。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_operation__action_create_receipt
 msgid "Define how the receipt action should be handled."
-msgstr ""
+msgstr "定义收货操作的处理方式。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_operation__action_create_refund
 msgid "Define how the refund action should be handled."
-msgstr ""
+msgstr "定义退款操作的处理方式。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_redelivery_wizard_view_form
 msgid "Deliver"
-msgstr ""
+msgstr "发货"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__delivered_qty
 msgid "Delivered Qty"
-msgstr ""
+msgstr "已交货数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__delivered_qty_done
 msgid "Delivered Qty Done"
-msgstr ""
+msgstr "已完成交付数量"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Delivered Quantity"
-msgstr ""
+msgstr "已交付数量"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Delivery"
-msgstr ""
+msgstr "发货"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__action_create_delivery
 msgid "Delivery Action"
-msgstr ""
+msgstr "发货操作"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__delivery_picking_count
 msgid "Delivery count"
-msgstr ""
+msgstr "发货数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__delivery_move_ids
 msgid "Delivery reservation"
-msgstr ""
+msgstr "发货预留"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__description
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__different_return_product
 #: model:ir.model.fields,field_description:rma.field_rma_operation__different_return_product
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking_line__different_return_product
 msgid "Different Return Product"
-msgstr ""
+msgstr "不同退货产品"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__display_name
@@ -821,12 +701,12 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_tag__display_name
 #: model:ir.model.fields,field_description:rma.field_rma_team__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "显示名称"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__prevent_delivery_grouping
 msgid "Do not group deliveries"
-msgstr ""
+msgstr "不合并发货"
 
 #. module: rma
 #. odoo-python
@@ -836,169 +716,167 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 #, python-format
 msgid "Draft"
-msgstr ""
+msgstr "草稿"
 
 #. module: rma
 #: model:mail.message.subtype,name:rma.mt_rma_draft
 #: model:mail.message.subtype,name:rma.mt_rma_team_rma_draft
 msgid "Draft RMA"
-msgstr ""
+msgstr "草稿 RMA"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_team_view_form
 msgid "Email"
-msgstr ""
+msgstr "电子邮件"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_email
 #: model_terms:ir.ui.view,arch_db:rma.rma_team_view_form
 msgid "Email Alias"
-msgstr ""
+msgstr "电子邮箱别名"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "Email Template"
-msgstr ""
+msgstr "电子邮件模板"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__rma_mail_confirmation_template_id
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__rma_mail_confirmation_template_id
 msgid "Email Template confirmation for RMA"
-msgstr ""
+msgstr "RMA 确认邮件模板"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__rma_mail_draft_confirmation_template_id
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__rma_mail_draft_confirmation_template_id
 msgid "Email Template draft notification for RMA"
-msgstr ""
+msgstr "RMA 草稿通知邮件模板"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__rma_mail_receipt_confirmation_template_id
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__rma_mail_receipt_confirmation_template_id
 msgid "Email Template receipt confirmation for RMA"
-msgstr ""
+msgstr "RMA 收货确认邮件模板"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_domain
 msgid "Email domain e.g. 'example.com' in 'odoo@example.com'"
-msgstr ""
+msgstr "电子邮件域名，例如 'odoo@example.com' 中的 'example.com'"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_company__rma_mail_confirmation_template_id
 #: model:ir.model.fields,help:rma.field_res_config_settings__rma_mail_confirmation_template_id
 msgid "Email sent to the customer once the RMA is confirmed."
-msgstr ""
+msgstr "RMA 确认后发送给客户的邮件。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_company__rma_mail_receipt_confirmation_template_id
 #: model:ir.model.fields,help:rma.field_res_config_settings__rma_mail_receipt_confirmation_template_id
 msgid "Email sent to the customer once the RMA products are received."
-msgstr ""
+msgstr "RMA 产品收货后发送给客户的邮件。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_company__rma_mail_draft_confirmation_template_id
 #: model:ir.model.fields,help:rma.field_res_config_settings__rma_mail_draft_confirmation_template_id
 msgid "Email sent to the customer when they place an RMA from the portal"
-msgstr ""
+msgstr "客户通过门户提交 RMA 时发送给客户的邮件。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "Emails"
-msgstr ""
+msgstr "电子邮件"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_operation__auto_confirm_reception
-msgid ""
-"Enable this option to automatically confirm the reception when the RMA is "
-"confirmed."
-msgstr ""
+msgid "Enable this option to automatically confirm the reception when the RMA is confirmed."
+msgstr "启用后，RMA 确认时自动确认收货。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/wizard/rma_split.py:0
 #, python-format
 msgid "Extracted RMA"
-msgstr ""
+msgstr "拆分出的 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__origin_split_rma_id
 msgid "Extracted from"
-msgstr ""
+msgstr "拆分自"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__finalization_id
 msgid "Finalization Reason"
-msgstr ""
+msgstr "结案原因"
 
 #. module: rma
 #: model:ir.model.constraint,message:rma.constraint_rma_finalization_name_company_uniq
 msgid "Finalization name already exists !"
-msgstr ""
+msgstr "结案名称已存在！"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_finalization_form
 msgid "Finish"
-msgstr ""
+msgstr "结束"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_finalization_wizard_view_form
 msgid "Finish RMA"
-msgstr ""
+msgstr "完成 RMA"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_finalization_wizard_action
 msgid "Finish RMA Manualy"
-msgstr ""
+msgstr "手动完成 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__group_rma_manual_finalization
 msgid "Finish RMA manually choosing a reason"
-msgstr ""
+msgstr "选择原因手动完成 RMA"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__finished
 msgid "Finished"
-msgstr ""
+msgstr "已完成"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_follower_ids
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "关注者"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_partner_ids
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "关注者（合作伙伴）"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Font Awesome图标，例如：fa-tasks"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Group By"
-msgstr ""
+msgstr "分组方式"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__rma_return_grouping
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__rma_return_grouping
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__rma_return_grouping
 msgid "Group RMA returns by customer address and warehouse"
-msgstr ""
+msgstr "按客户地址和仓库合并 RMA 退货"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "Group RMA returns by customer and warehouse."
-msgstr ""
+msgstr "按客户和仓库合并 RMA 退货。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__has_message
 #: model:ir.model.fields,field_description:rma.field_rma_team__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "有消息"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__id
@@ -1010,111 +888,101 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_tag__id
 #: model:ir.model.fields,field_description:rma.field_rma_team__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_parent_thread_id
-msgid ""
-"ID of the parent record holding the alias (example: project holding the task "
-"creation alias)"
-msgstr ""
+msgid "ID of the parent record holding the alias (example: project holding the task creation alias)"
+msgstr "拥有别名的上级记录 ID（例如：包含任务创建别名的项目）"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "图标"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "指示异常活动的图标。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__different_return_product
 #: model:ir.model.fields,help:rma.field_rma_operation__different_return_product
 #: model:ir.model.fields,help:rma.field_stock_return_picking_line__different_return_product
-msgid ""
-"If checked, allows the return of a product different from the one originally "
-"ordered. Used if the delivery is created automatically"
-msgstr ""
+msgid "If checked, allows the return of a product different from the one originally ordered. Used if the delivery is created automatically"
+msgstr "勾选后允许退回与原始订购不同的产品。仅在自动创建发货单时使用。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__message_needaction
 #: model:ir.model.fields,help:rma.field_rma_team__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "如果勾选此项，则需要查看新消息。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__message_has_error
+#: model:ir.model.fields,help:rma.field_rma__message_has_sms_error
 #: model:ir.model.fields,help:rma.field_rma_team__message_has_error
+#: model:ir.model.fields,help:rma.field_rma_team__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "如果勾选此项， 某些消息将出现发送错误。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_operation__prevent_delivery_grouping
-msgid ""
-"If enabled, RMAs using this operation will NOT be grouped into a single "
-"delivery picking, even if the company setting allows grouping."
-msgstr ""
+msgid "If enabled, RMAs using this operation will NOT be grouped into a single delivery picking, even if the company setting allows grouping."
+msgstr "启用后，即使公司设置允许合并，使用此操作类型的 RMA 也不会合并到同一发货单中。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_bounced_content
-msgid ""
-"If set, this content will automatically be sent out to unauthorized users "
-"instead of the default message."
-msgstr ""
+msgid "If set, this content will automatically be sent out to unauthorized users instead of the default message."
+msgstr "如果设置，该内容而非默认消息将自动发送给未经授权的用户。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__active
-msgid ""
-"If the active field is set to false, it will allow you to hide the RMA Team "
-"without removing it."
-msgstr ""
+msgid "If the active field is set to false, it will allow you to hide the RMA Team without removing it."
+msgstr "若取消激活，可在不移除的情况下隐藏该 RMA 团队。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "Incoming e-mail"
-msgstr ""
+msgstr "接收邮件"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__manual_finish_allowed
-msgid ""
-"Indicates whether this RMA can be manually finished, without requiring "
-"further processing such as a receipt, delivery, or refund."
-msgstr ""
+msgid "Indicates whether this RMA can be manually finished, without requiring further processing such as a receipt, delivery, or refund."
+msgstr "指示该 RMA 是否可手动完成，而无需收货、发货或退款等后续处理。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__partner_invoice_id
 msgid "Invoice Address"
-msgstr ""
+msgstr "发票地址"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Invoicing Address:"
-msgstr ""
+msgstr "开票地址："
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Invoicing and Shipping Address:"
-msgstr ""
+msgstr "开票与送货地址："
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_is_follower
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "是关注者"
 
 #. module: rma
 #: model:ir.model,name:rma.model_account_move
 msgid "Journal Entry"
-msgstr ""
+msgstr "日记账分录"
 
 #. module: rma
 #: model:ir.model,name:rma.model_account_move_line
 msgid "Journal Item"
-msgstr ""
+msgstr "日记账项目"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__write_uid
@@ -1126,7 +994,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_tag__write_uid
 #: model:ir.model.fields,field_description:rma.field_rma_team__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "最后更新人"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__write_date
@@ -1138,90 +1006,87 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_tag__write_date
 #: model:ir.model.fields,field_description:rma.field_rma_team__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "上次更新日期"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Late RMAs"
-msgstr ""
+msgstr "逾期 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_incoming_local
 msgid "Local-part based incoming detection"
-msgstr ""
+msgstr "基于本地部件的来件检测"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__location_id
 msgid "Location"
-msgstr ""
+msgstr "位置"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Lock"
-msgstr ""
+msgstr "锁定"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__locked
 msgid "Locked"
-msgstr ""
+msgstr "已锁定"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.action_rma_finalization
-msgid ""
-"Manage RMA finalization reasons to better classify them for tracking and "
-"analysis purposes."
-msgstr ""
+msgid "Manage RMA finalization reasons to better classify them for tracking and analysis purposes."
+msgstr "管理 RMA 结案原因，便于分类跟踪与分析。"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.action_rma_tag
-msgid ""
-"Manage RMA tags to better classify them for tracking and analysis purposes."
-msgstr ""
+msgid "Manage RMA tags to better classify them for tracking and analysis purposes."
+msgstr "管理 RMA 标签，便于分类跟踪与分析。"
 
 #. module: rma
 #: model:ir.module.category,description:rma.rma_module_category
 msgid "Manage Return Merchandise Authorizations (RMAs)."
-msgstr ""
+msgstr "管理退货授权（RMA）。"
 
 #. module: rma
 #: model:res.groups,name:rma.rma_group_manager
 msgid "Manager"
-msgstr ""
+msgstr "管理员"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__manual_finish_allowed
 msgid "Manual Finish Allowed"
-msgstr ""
+msgstr "允许手动完成"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_delivery__manual_after_receipt
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_refund__manual_after_receipt
 msgid "Manually After Receipt"
-msgstr ""
+msgstr "收货后手动"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_delivery__manual_on_confirm
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_receipt__manual_on_confirm
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_refund__manual_on_confirm
 msgid "Manually on Confirm"
-msgstr ""
+msgstr "确认时手动"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_has_error
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "消息发送错误"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_ids
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "消息"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "我的活动截止时间"
 
 #. module: rma
 #. odoo-python
@@ -1231,176 +1096,166 @@ msgstr ""
 #: model:ir.model.fields,field_description:rma.field_rma_team__name
 #, python-format
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #. module: rma
 #. odoo-python
-#: code:addons/rma/models/rma.py:0
+#: code:addons/rma/models/rma.py:0 code:addons/rma/models/rma.py:0
+#: code:addons/rma/models/rma.py:0 code:addons/rma/models/rma.py:0
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 #, python-format
 msgid "New"
-msgstr ""
+msgstr "创建"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.action_rma_form
 msgid "New RMA"
-msgstr ""
+msgstr "新 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "下一活动截止日期"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "下一活动摘要"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "下一活动类型"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "None of the selected RMAs can perform a replacement."
-msgstr ""
+msgstr "所选 RMA 均无法执行替换。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "None of the selected RMAs can perform a return."
-msgstr ""
+msgstr "所选 RMA 均无法执行退货。"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__priority__0
 msgid "Normal"
-msgstr ""
+msgstr "正常"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_needaction_counter
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "操作数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__message_has_error_counter
 #: model:ir.model.fields,field_description:rma.field_rma_team__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "错误数量"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__message_needaction_counter
 #: model:ir.model.fields,help:rma.field_rma_team__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "需要采取行动的消息数量"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__message_has_error_counter
 #: model:ir.model.fields,help:rma.field_rma_team__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "发送错误的消息的数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking_line__rma_operation_id
 msgid "Operation"
-msgstr ""
+msgstr "操作类型"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_operation_act_window
 #: model:ir.ui.menu,name:rma.rma_operation_menu
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "Operations"
-msgstr ""
+msgstr "操作类型"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_force_thread_id
-msgid ""
-"Optional ID of a thread (record) to which all incoming messages will be "
-"attached, even if they did not reply to it. If set, this will disable the "
-"creation of new records completely."
-msgstr ""
+msgid "Optional ID of a thread (record) to which all incoming messages will be attached, even if they did not reply to it. If set, this will disable the creation of new records completely."
+msgstr "可选的对话串（记录）ID，所有传入的消息都将附加到该对话串，即使未回复。如果设置了此选项，将完全禁用创建新记录。"
 
 #. module: rma
 #: model:ir.ui.menu,name:rma.rma_orders_menu
 msgid "Orders"
-msgstr ""
+msgstr "RMA单"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__picking_id
 msgid "Origin Delivery"
-msgstr ""
+msgstr "原发货单"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Origin delivery"
-msgstr ""
+msgstr "原发货单"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__move_id
 msgid "Origin move"
-msgstr ""
+msgstr "原始库存移动"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Other Information"
-msgstr ""
+msgstr "其他信息"
 
 #. module: rma
 #: model:ir.ui.menu,name:rma.rma_dashboard_menu
 msgid "Overview"
-msgstr ""
+msgstr "概述"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_parent_model_id
 msgid "Parent Model"
-msgstr ""
+msgstr "上级模型"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_parent_thread_id
 msgid "Parent Record Thread ID"
-msgstr ""
+msgstr "上级记录对话串 ID"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_parent_model_id
-msgid ""
-"Parent model holding the alias. The model holding the alias reference is not "
-"necessarily the model given by alias_model_id (example: project "
-"(parent_model) and task (model))"
-msgstr ""
+msgid "Parent model holding the alias. The model holding the alias reference is not necessarily the model given by alias_model_id (example: project (parent_model) and task (model))"
+msgstr "有别名的上级模型。持有别名引用的模型不一定是由alias_model_id 指定的模型，例如：项目 (parent_model) 和任务（model）"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Partner"
-msgstr ""
+msgstr "合作伙伴"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_contact
-msgid ""
-"Policy to post a message on the document using the mailgateway.\n"
-"- everyone: everyone can post\n"
-"- partners: only authenticated partners\n"
-"- followers: only followers of the related document or members of following "
-"channels\n"
-msgstr ""
+msgid "Policy to post a message on the document using the mailgateway.\n- everyone: everyone can post\n- partners: only authenticated partners\n- followers: only followers of the related document or members of following channels\n"
+msgstr "使用邮件网关在文档中发布消息的政策：\n- 所有人：任何人都可以发布\n- 合作伙伴：仅限认证通过的合作伙伴\n- 关注者：仅限关联文档或关注频道的成员\n"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__access_url
 msgid "Portal Access URL"
-msgstr ""
+msgstr "门户网站访问网址"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Preview"
-msgstr ""
+msgstr "预览"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__priority
 msgid "Priority"
-msgstr ""
+msgstr "优先级"
 
 #. module: rma
 #. odoo-python
@@ -1409,43 +1264,42 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 #, python-format
 msgid "Processed"
-msgstr ""
+msgstr "已处理"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__procurement_group_id
 msgid "Procurement group"
-msgstr ""
+msgstr "补货组"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__product_id
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_rmas
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Product"
-msgstr ""
+msgstr "产品"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__product_uom_qty
 msgid "Product qty"
-msgstr ""
+msgstr "产品数量"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__return_product_id
 #: model:ir.model.fields,help:rma.field_stock_return_picking_line__return_product_id
-msgid ""
-"Product to be returned if it's different from the originally delivered item."
-msgstr ""
+msgid "Product to be returned if it's different from the originally delivered item."
+msgstr "若退回产品与原始交付商品不同，则填写此产品。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_tag__is_public
 msgid "Public Tag"
-msgstr ""
+msgstr "公开标签"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__product_uom_qty
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_rmas
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Quantity"
-msgstr ""
+msgstr "数量"
 
 #. module: rma
 #. odoo-python
@@ -1453,26 +1307,24 @@ msgstr ""
 #: model:ir.model.constraint,message:rma.constraint_rma_split_wizard_check_product_uom_qty_positive
 #, python-format
 msgid "Quantity must be greater than 0."
-msgstr ""
+msgstr "数量必须大于 0。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_split_wizard__product_uom_qty
 msgid "Quantity to extract"
-msgstr ""
+msgstr "拆分数量"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"Quantity to extract cannot be greater than remaining delivery quantity "
-"(%(remaining_qty)s %(product_uom)s)"
-msgstr ""
+msgid "Quantity to extract cannot be greater than remaining delivery quantity (%(remaining_qty)s %(product_uom)s)"
+msgstr "拆分数量不能大于剩余交付数量（%(remaining_qty)s %(product_uom)s）"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_split_wizard__product_uom_qty
 msgid "Quantity to extract to a new RMA."
-msgstr ""
+msgstr "拆分到新 RMA 的数量。"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_action
@@ -1487,150 +1339,150 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.view_partner_form
 #: model_terms:ir.ui.view,arch_db:rma.view_picking_form
 msgid "RMA"
-msgstr ""
+msgstr "RMA"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_rmas
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "RMA #"
-msgstr ""
+msgstr "RMA 编号"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/res_company.py:0
 #, python-format
 msgid "RMA Code"
-msgstr ""
+msgstr "RMA 编码"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "RMA Confirmation Email"
-msgstr ""
+msgstr "RMA 确认邮件"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "RMA Date"
-msgstr ""
+msgstr "RMA 日期"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "RMA Deadline"
-msgstr ""
+msgstr "RMA 截止日期"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/stock_warehouse.py:0
 #, python-format
 msgid "RMA Delivery Orders"
-msgstr ""
+msgstr "RMA 发货单"
 
 #. module: rma
 #: model:ir.model,name:rma.model_rma_delivery_wizard
 msgid "RMA Delivery Wizard"
-msgstr ""
+msgstr "RMA 发货向导"
 
 #. module: rma
 #: model:mail.template,name:rma.mail_template_rma_draft_notification
 msgid "RMA Draft Notification"
-msgstr ""
+msgstr "RMA 草稿通知"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.view_rma_finalization_form
 msgid "RMA Finalization"
-msgstr ""
+msgstr "RMA 结案"
 
 #. module: rma
 #: model:ir.model,name:rma.model_rma_finalization
 msgid "RMA Finalization Reason"
-msgstr ""
+msgstr "RMA 结案原因"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.action_rma_finalization
 #: model:ir.ui.menu,name:rma.rma_configuration_rma_finalization_menu
 #: model_terms:ir.ui.view,arch_db:rma.rma_finalization_view_search
 msgid "RMA Finalization Reasons"
-msgstr ""
+msgstr "RMA 结案原因"
 
 #. module: rma
 #: model:ir.model,name:rma.model_rma_finalization_wizard
 msgid "RMA Finalization Wizard"
-msgstr ""
+msgstr "RMA 结案向导"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_warehouse__rma_in_type_id
 msgid "RMA In Type"
-msgstr ""
+msgstr "RMA 入库类型"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_warehouse__rma_loc_id
 msgid "RMA Location"
-msgstr ""
+msgstr "RMA 库位"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "RMA Manual Finalization"
-msgstr ""
+msgstr "RMA 手动结案"
 
 #. module: rma
 #: model:mail.message.subtype,name:rma.mt_rma_notification
 #: model:mail.message.subtype,name:rma.mt_rma_team_rma_notification
 #: model:mail.template,name:rma.mail_template_rma_notification
 msgid "RMA Notification"
-msgstr ""
+msgstr "RMA 通知"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_rma_page
 msgid "RMA Order -"
-msgstr ""
+msgstr "RMA 单 -"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_home_menu_rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_home_rma
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_rmas
 msgid "RMA Orders"
-msgstr ""
+msgstr "RMA 单"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_warehouse__rma_out_type_id
 msgid "RMA Out Type"
-msgstr ""
+msgstr "RMA 出库类型"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_dashboard_action
 msgid "RMA Overview"
-msgstr ""
+msgstr "RMA 概览"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "RMA Receipt Confirmation Email"
-msgstr ""
+msgstr "RMA 收货确认邮件"
 
 #. module: rma
 #: model:mail.template,name:rma.mail_template_rma_receipt_notification
 msgid "RMA Receipt Notification"
-msgstr ""
+msgstr "RMA 收货通知"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/stock_warehouse.py:0
 #, python-format
 msgid "RMA Receipts"
-msgstr ""
+msgstr "RMA 收货单"
 
 #. module: rma
 #: model:ir.actions.report,name:rma.report_rma_action
 msgid "RMA Report"
-msgstr ""
+msgstr "RMA 报表"
 
 #. module: rma
 #: model:ir.model,name:rma.model_rma_split_wizard
 msgid "RMA Split Wizard"
-msgstr ""
+msgstr "RMA 拆分向导"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.view_rma_tag_form
 msgid "RMA Tag"
-msgstr ""
+msgstr "RMA 标签"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.action_rma_tag
@@ -1638,7 +1490,7 @@ msgstr ""
 #: model:ir.ui.menu,name:rma.rma_configuration_rma_tag_menu
 #: model_terms:ir.ui.view,arch_db:rma.rma_tag_view_search
 msgid "RMA Tags"
-msgstr ""
+msgstr "RMA 标签"
 
 #. module: rma
 #: model:ir.model,name:rma.model_rma_team
@@ -1646,102 +1498,108 @@ msgstr ""
 #: model:ir.ui.menu,name:rma.rma_configuration_rma_team_menu
 #: model_terms:ir.ui.view,arch_db:rma.rma_team_view_form
 msgid "RMA Team"
-msgstr ""
+msgstr "RMA 团队"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_users__rma_team_id
 msgid "RMA Team the user is member of."
-msgstr ""
+msgstr "用户所属的 RMA 团队。"
 
 #. module: rma
 #: model:mail.message.subtype,description:rma.mt_rma_notification
 msgid "RMA automatic customer notifications"
-msgstr ""
+msgstr "RMA 自动客户通知"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_partner__rma_count
 #: model:ir.model.fields,field_description:rma.field_res_users__rma_count
 #: model:ir.model.fields,field_description:rma.field_stock_picking__rma_count
 msgid "RMA count"
-msgstr ""
+msgstr "RMA 数量"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "RMA draft notification Email"
-msgstr ""
+msgstr "RMA 草稿通知邮件"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_warehouse__rma_in_route_id
 msgid "RMA in Route"
-msgstr ""
+msgstr "RMA 入库路线"
 
 #. module: rma
 #: model:mail.message.subtype,description:rma.mt_rma_draft
 msgid "RMA in draft state"
-msgstr ""
+msgstr "草稿状态的 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_warehouse__rma_out_replace_route_id
 msgid "RMA out Replace Route"
-msgstr ""
+msgstr "RMA 替换出库路线"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_warehouse__rma_out_route_id
 msgid "RMA out Route"
-msgstr ""
+msgstr "RMA 出库路线"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_move__rma_receiver_ids
 msgid "RMA receivers"
-msgstr ""
+msgstr "RMA 收货单"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_stock_warehouse__rma
 msgid "RMA related products can be stored in this warehouse."
-msgstr ""
+msgstr "RMA 相关产品可存放在此仓库。"
 
 #. module: rma
 #: model:ir.model,name:rma.model_rma_operation
 msgid "RMA requested operation"
-msgstr ""
+msgstr "RMA 请求的操作类型"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_move__rma_id
 msgid "RMA return"
-msgstr ""
+msgstr "RMA 退货"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_team_action
 #: model:ir.model.fields,field_description:rma.field_rma__team_id
 msgid "RMA team"
-msgstr ""
+msgstr "RMA 团队"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_partner__rma_ids
 #: model:ir.model.fields,field_description:rma.field_res_users__rma_ids
 #: model:ir.model.fields,field_description:rma.field_stock_move__rma_ids
 msgid "RMAs"
-msgstr ""
+msgstr "RMA"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "RMAs which deadline has passed"
-msgstr ""
+msgstr "已过截止日期的 RMA"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "RMAs yet to be fully processed"
-msgstr ""
+msgstr "尚未完全处理的 RMA"
+
+#. module: rma
+#: model:ir.model.fields,field_description:rma.field_rma__rating_ids
+#: model:ir.model.fields,field_description:rma.field_rma_team__rating_ids
+msgid "Ratings"
+msgstr "点评"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_finalization_wizard__finalization_id
 msgid "Reason"
-msgstr ""
+msgstr "原因"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_finalization__name
 msgid "Reason Name"
-msgstr ""
+msgstr "原因名称"
 
 #. module: rma
 #. odoo-python
@@ -1749,28 +1607,28 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 #, python-format
 msgid "Receipt"
-msgstr ""
+msgstr "收货单"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__received
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Received"
-msgstr ""
+msgstr "已收"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__reception_move_id
 msgid "Reception move"
-msgstr ""
+msgstr "收货移动"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__alias_force_thread_id
 msgid "Record Thread ID"
-msgstr ""
+msgstr "记录对话串 ID"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__origin
 msgid "Reference of the document that generated this RMA."
-msgstr ""
+msgstr "生成此 RMA 的原始单据编号。"
 
 #. module: rma
 #. odoo-python
@@ -1780,37 +1638,37 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 #, python-format
 msgid "Refund"
-msgstr "退货"
+msgstr "退款"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_operation__action_create_refund
 msgid "Refund Action"
-msgstr ""
+msgstr "退款操作"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__refund_line_id
 msgid "Refund Line"
-msgstr ""
+msgstr "退款明细"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__partner_invoice_id
 msgid "Refund address for current RMA."
-msgstr ""
+msgstr "当前 RMA 的退款地址。"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__refunded
 msgid "Refunded"
-msgstr ""
+msgstr "已退款"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__remaining_qty
 msgid "Remaining delivered qty"
-msgstr ""
+msgstr "剩余已交付数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__remaining_qty_to_done
 msgid "Remaining delivered qty to done"
-msgstr ""
+msgstr "待完成的剩余交付数量"
 
 #. module: rma
 #: model:rma.operation,name:rma.rma_operation_return
@@ -1822,280 +1680,274 @@ msgstr "维修"
 #: model:rma.operation,name:rma.rma_operation_replace
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Replace"
-msgstr "换货"
+msgstr "替换"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__product_id
 msgid "Replace Product"
-msgstr "换货产品"
+msgstr "替换产品"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__replaced
 msgid "Replaced"
-msgstr "已换货"
+msgstr "已替换"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"Replacement: Move <a href=\"#\" data-oe-model=\"stock.move\" data-oe-"
-"id=\"%(move_id)d\">%(move_name)s</a> (Picking <a href=\"#\" data-oe-"
-"model=\"stock.picking\" data-oe-id=\"%(picking_id)d\"> %(picking_name)s</a>) "
-"has been created."
-msgstr ""
+msgid "Replacement: Move <a href=\"#\" data-oe-model=\"stock.move\" data-oe-id=\"%(move_id)d\">%(move_name)s</a> (Picking <a href=\"#\" data-oe-model=\"stock.picking\" data-oe-id=\"%(picking_id)d\"> %(picking_name)s</a>) has been created."
+msgstr "已创建替换：移动 <a href=\"#\" data-oe-model=\"stock.move\" data-oe-id=\"%(move_id)d\">%(move_name)s</a>（调拨单 <a href=\"#\" data-oe-model=\"stock.picking\" data-oe-id=\"%(picking_id)d\"> %(picking_name)s</a>）。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"Replacement:<br/>Product <a href=\"#\" data-oe-model=\"product.product\" "
-"data-oe-id=\"%(id)d\">%(name)s</a><br/>Quantity %(qty)s %(uom)s<br/>This "
-"replacement did not create a new move, but one of the previously created "
-"moves was updated with this data."
-msgstr ""
+msgid "Replacement:<br/>Product <a href=\"#\" data-oe-model=\"product.product\" data-oe-id=\"%(id)d\">%(name)s</a><br/>Quantity %(qty)s %(uom)s<br/>This replacement did not create a new move, but one of the previously created moves was updated with this data."
+msgstr "替换：<br/>产品 <a href=\"#\" data-oe-model=\"product.product\" data-oe-id=\"%(id)d\">%(name)s</a><br/>数量 %(qty)s %(uom)s<br/>此替换未创建新的移动，但更新了之前创建的其中一个移动。"
 
 #. module: rma
 #: model:ir.ui.menu,name:rma.rma_reporting_menu
 msgid "Reporting"
-msgstr ""
+msgstr "报告"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__operation_id
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking__rma_operation_id
 #: model_terms:ir.ui.view,arch_db:rma.report_rma_document
 msgid "Requested operation"
-msgstr ""
+msgstr "请求的操作类型"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "Required field(s):%s"
-msgstr ""
+msgstr "必填字段：%s"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__user_id
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Responsible"
-msgstr ""
+msgstr "负责人"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "责任用户"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking__location_id
 msgid "Return Location"
-msgstr ""
+msgstr "退回位置"
 
 #. module: rma
 #: model:ir.model,name:rma.model_stock_return_picking
 msgid "Return Picking"
-msgstr ""
+msgstr "退货调拨"
 
 #. module: rma
 #: model:ir.model,name:rma.model_stock_return_picking_line
 msgid "Return Picking Line"
-msgstr ""
+msgstr "退货调拨明细"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__return_product_id
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking_line__return_product_id
 msgid "Return Product"
-msgstr ""
+msgstr "退货产品"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/stock_move.py:0
 #, python-format
 msgid "Return of %s"
-msgstr ""
+msgstr "退回 %s"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_delivery_wizard_action
 #: model:ir.model.fields.selection,name:rma.selection__rma_delivery_wizard__type__return
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Return to customer"
-msgstr ""
+msgstr "退回客户"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"Return: <a href=\"#\" data-oe-model=\"stock.picking\" data-oe-"
-"id=\"%(id)d\">%(name)s</a> has been created."
-msgstr ""
+msgid "Return: <a href=\"#\" data-oe-model=\"stock.picking\" data-oe-id=\"%(id)d\">%(name)s</a> has been created."
+msgstr "退货：<a href=\"#\" data-oe-model=\"stock.picking\" data-oe-id=\"%(id)d\">%(name)s</a> 已创建。"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__returned
 msgid "Returned"
-msgstr ""
+msgstr "已退回"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/wizard/stock_picking_return.py:0
 #, python-format
 msgid "Returned Picking"
-msgstr ""
+msgstr "退货调拨单"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_tag__rma_ids
 msgid "Rma"
-msgstr ""
+msgstr "RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__rma_count
 msgid "Rma Count"
-msgstr ""
+msgstr "RMA 数量"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking__rma_location_ids
 msgid "Rma Location"
-msgstr ""
+msgstr "RMA 库位"
+
+#. module: rma
+#: model:ir.model.fields,field_description:rma.field_rma__message_has_sms_error
+#: model:ir.model.fields,field_description:rma.field_rma_team__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "短信发送错误"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__scheduled_date
 msgid "Scheduled Date"
-msgstr ""
+msgstr "安排的日期"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__access_token
 msgid "Security Token"
-msgstr ""
+msgstr "安全令牌"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__send_rma_confirmation
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__send_rma_confirmation
 msgid "Send RMA Confirmation"
-msgstr ""
+msgstr "发送 RMA 确认"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__send_rma_receipt_confirmation
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__send_rma_receipt_confirmation
 msgid "Send RMA Receipt Confirmation"
-msgstr ""
+msgstr "发送 RMA 收货确认"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_res_company__send_rma_draft_confirmation
 #: model:ir.model.fields,field_description:rma.field_res_config_settings__send_rma_draft_confirmation
 msgid "Send RMA draft Confirmation"
-msgstr ""
+msgstr "发送 RMA 草稿确认"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Send by Email"
-msgstr ""
+msgstr "通过EMail发送"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Send by Mail"
-msgstr ""
+msgstr "通过邮件发送"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__sent
 msgid "Sent"
-msgstr ""
+msgstr "已发送"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__sequence
 msgid "Sequence"
-msgstr ""
+msgstr "序列"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/stock_warehouse.py:0
 #, python-format
 msgid "Sequence RMA in"
-msgstr ""
+msgstr "RMA 入库序列"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/stock_warehouse.py:0
 #, python-format
 msgid "Sequence RMA out"
-msgstr ""
+msgstr "RMA 出库序列"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Set to draft"
-msgstr ""
+msgstr "设为草稿"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.action_rma_config_settings
 #: model:ir.ui.menu,name:rma.menu_rma_general_settings
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_form_view
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Share"
-msgstr ""
+msgstr "分享"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__partner_shipping_id
 msgid "Shipping Address"
-msgstr ""
+msgstr "交货地址"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__partner_shipping_id
 msgid "Shipping address for current RMA."
-msgstr ""
+msgstr "当前 RMA 的收货地址。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__show_create_receipt
 msgid "Show Create Receipt Button"
-msgstr ""
+msgstr "显示“创建收货单”按钮"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__show_create_return
 msgid "Show Create Return Button"
-msgstr ""
+msgstr "显示“创建退货单”按钮"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__show_create_refund
 msgid "Show Create refund Button"
-msgstr ""
+msgstr "显示“创建退款单”按钮"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__show_create_replace
 msgid "Show Create replace Button"
-msgstr ""
+msgstr "显示“创建替换单”按钮"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__origin
 msgid "Source Document"
-msgstr ""
+msgstr "源单据"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_split_wizard_view_form2
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Split"
-msgstr ""
+msgstr "拆分"
 
 #. module: rma
 #: model:ir.actions.act_window,name:rma.rma_split_wizard_action
 msgid "Split RMA"
-msgstr ""
+msgstr "拆分 RMA"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"Split: <a href=\"#\" data-oe-model=\"rma\" data-oe-id=\"%(id)d\">%(name)s</"
-"a> has been created."
-msgstr ""
+msgid "Split: <a href=\"#\" data-oe-model=\"rma\" data-oe-id=\"%(id)d\">%(name)s</a> has been created."
+msgstr "拆分：<a href=\"#\" data-oe-model=\"rma\" data-oe-id=\"%(id)d\">%(name)s</a> 已创建。"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__state
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "State"
-msgstr ""
+msgstr "状态"
 
 #. module: rma
 #. odoo-python
@@ -2103,367 +1955,334 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:rma.portal_my_rmas
 #, python-format
 msgid "Status"
-msgstr ""
+msgstr "状态"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__activity_state
-msgid ""
-"Status based on activities\n"
-"Overdue: Due date is already passed\n"
-"Today: Activity date is today\n"
-"Planned: Future activities."
-msgstr ""
+msgid "Status based on activities\nOverdue: Due date is already passed\nToday: Activity date is today\nPlanned: Future activities."
+msgstr "基于活动的状态\n逾期：超出到期日期\n今天：活动日期是今天\n计划：未来活动。"
 
 #. module: rma
 #: model:ir.model,name:rma.model_stock_move
 msgid "Stock Move"
-msgstr ""
+msgstr "库存移动"
 
 #. module: rma
 #: model:ir.model,name:rma.model_stock_rule
 msgid "Stock Rule"
-msgstr ""
+msgstr "库存规则"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_tag__name
 msgid "Tag Name"
-msgstr ""
+msgstr "标签名称"
 
 #. module: rma
 #: model:ir.model.constraint,message:rma.constraint_rma_tag_name_uniq
 msgid "Tag name already exists !"
-msgstr ""
+msgstr "标签名称已存在！"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__tag_ids
 msgid "Tags"
-msgstr ""
+msgstr "标签"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Tags..."
-msgstr ""
+msgstr "标签..."
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__user_id
 msgid "Team Leader"
-msgstr ""
+msgstr "团队负责人"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_team__member_ids
 #: model_terms:ir.ui.view,arch_db:rma.rma_team_view_form
 msgid "Team Members"
-msgstr ""
+msgstr "团队成员"
 
 #. module: rma
 #: model:ir.model.constraint,message:rma.constraint_rma_operation_name_uniq
 msgid "That operation name already exists !"
-msgstr ""
+msgstr "该操作类型名称已存在！"
 
 #. module: rma
 #: model_terms:ir.actions.act_window,help:rma.rma_dashboard_action
-msgid ""
-"The RMA operation system allows you to configure each return operation\n"
-"                with specific settings that will adjust its behavior."
-msgstr ""
+msgid "The RMA operation system allows you to configure each return operation\n                with specific settings that will adjust its behavior."
+msgstr "RMA 操作类型系统允许您为每种退货操作类型配置特定设置，以调整其行为。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_tag__active
 msgid "The active field allows you to hide the category without removing it."
-msgstr ""
+msgstr "活动字段允许您隐藏类别而不删除它。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_model_id
-msgid ""
-"The model (Odoo Document Kind) to which this alias corresponds. Any incoming "
-"email that does not reply to an existing record will cause the creation of a "
-"new record of this model (e.g. a Project Task)"
-msgstr ""
+msgid "The model (Odoo Document Kind) to which this alias corresponds. Any incoming email that does not reply to an existing record will cause the creation of a new record of this model (e.g. a Project Task)"
+msgstr "该别名对应的模型（Odoo 文档种类）。任何不属于回复已有记录的邮件，将导致创建该模型的新记录（例如：项目任务）"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_team__alias_name
-msgid ""
-"The name of the email alias, e.g. 'jobs' if you want to catch emails for "
-"<jobs@example.odoo.com>"
-msgstr ""
+msgid "The name of the email alias, e.g. 'jobs' if you want to catch emails for <jobs@example.odoo.com>"
+msgstr "邮箱别名，如“jobs”，填写即表示您想接收<jobs@cotong.com>"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/stock_move.py:0
 #, python-format
-msgid ""
-"The quantity done for the product '%(id)s' must be equal to its initial "
-"demand because the stock move is linked to an RMA (%(name)s)."
-msgstr ""
+msgid "The quantity done for the product '%(id)s' must be equal to its initial demand because the stock move is linked to an RMA (%(name)s)."
+msgstr "由于该库存移动已关联 RMA（%(name)s），产品“%(id)s”的完成数量必须等于其初始需求数量。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "The quantity to return is greater than remaining quantity."
-msgstr ""
+msgstr "退货数量大于剩余数量。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "The reception must be done before finishing this rma"
-msgstr ""
+msgstr "必须先完成收货，才能完成此 RMA"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
-msgid ""
-"The selected operation requires a return product different from the "
-"originally delivered item. Please select the product to return."
-msgstr ""
+msgid "The selected operation requires a return product different from the originally delivered item. Please select the product to return."
+msgstr "所选操作类型要求退回与原始交付商品不同的产品。请选择要退回的产品。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma_tag__is_public
 msgid "The tag is visible in the portal view"
-msgstr ""
+msgstr "该标签在门户视图中可见"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/account_move.py:0
 #, python-format
-msgid ""
-"There is at least one invoice lines whose quantity is less than the quantity "
-"specified in its linked RMA."
-msgstr ""
+msgid "There is at least one invoice lines whose quantity is less than the quantity specified in its linked RMA."
+msgstr "至少有一行发票的数量小于其关联 RMA 中指定的数量。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "This RMA cannot be split."
-msgstr ""
+msgstr "此 RMA 无法拆分。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "This RMA cannot perform a replacement."
-msgstr ""
+msgstr "此 RMA 无法执行替换。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "This RMA cannot perform a return."
-msgstr ""
+msgstr "此 RMA 无法执行退货。"
 
 #. module: rma
 #: model:ir.actions.server,name:rma.rma_refund_action_server
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "To Refund"
-msgstr ""
+msgstr "待退款"
 
 #. module: rma
 #: model:ir.model,name:rma.model_stock_picking
 msgid "Transfer"
-msgstr ""
+msgstr "调拨"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__type
 msgid "Type"
-msgstr ""
+msgstr "类型"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_stock_return_picking__picking_type_code
 msgid "Type of Operation"
-msgstr ""
+msgstr "操作类型"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "记录中异常活动的类型。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Unassigned RMAs"
-msgstr ""
+msgstr "未分配 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__product_uom
 #: model:ir.model.fields,field_description:rma.field_rma_split_wizard__product_uom
 msgid "Unit of measure"
-msgstr ""
+msgstr "计量单位"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_form
 msgid "Unlock"
-msgstr ""
+msgstr "解锁"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_view_search
 msgid "Unresolved RMAs"
-msgstr ""
+msgstr "未解决 RMA"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__product_uom
 msgid "UoM"
-msgstr ""
+msgstr "计量单位"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma_operation__action_create_refund__update_quantity
 msgid "Update Quantities"
-msgstr ""
+msgstr "更新数量"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__priority__1
 msgid "Urgent"
-msgstr ""
+msgstr "紧急"
 
 #. module: rma
 #: model:ir.model,name:rma.model_res_users
 msgid "User"
-msgstr ""
+msgstr "用户"
 
 #. module: rma
 #: model:res.groups,name:rma.rma_group_user_all
 msgid "User: All Documents"
-msgstr ""
+msgstr "用户: 所有单据"
 
 #. module: rma
 #: model:res.groups,name:rma.rma_group_user_own
 msgid "User: Own Documents Only"
-msgstr ""
+msgstr "用户: 仅自己的单据"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "Values set here are company-specific."
-msgstr ""
+msgstr "此处设置的值是特定于每家公司的"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.rma_operation_kanban
 msgid "View"
-msgstr ""
+msgstr "视图"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__waiting_replacement
 msgid "Waiting for replacement"
-msgstr ""
+msgstr "等待替换"
 
 #. module: rma
 #: model:ir.model.fields.selection,name:rma.selection__rma__state__waiting_return
 msgid "Waiting for return"
-msgstr ""
+msgstr "等待退货"
 
 #. module: rma
 #: model:ir.model,name:rma.model_stock_warehouse
 #: model:ir.model.fields,field_description:rma.field_rma__warehouse_id
 #: model:ir.model.fields,field_description:rma.field_rma_delivery_wizard__warehouse_id
 msgid "Warehouse"
-msgstr ""
+msgstr "仓库"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__website_message_ids
 #: model:ir.model.fields,field_description:rma.field_rma_team__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "网站消息"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__website_message_ids
 #: model:ir.model.fields,help:rma.field_rma_team__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "网站沟通记录"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_company__send_rma_draft_confirmation
 #: model:ir.model.fields,help:rma.field_res_config_settings__send_rma_draft_confirmation
 msgid "When a customer places an RMA, send a notification with it"
-msgstr ""
+msgstr "客户提交 RMA 时发送通知"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
-msgid ""
-"When customers themselves place an RMA from the portal, send an automatic "
-"notification acknowleging it."
-msgstr ""
+msgid "When customers themselves place an RMA from the portal, send an automatic notification acknowleging it."
+msgstr "当客户自行通过门户提交 RMA 时，自动发送确认通知。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
 msgid "When the RMA is confirmed, send an automatic information email."
-msgstr ""
+msgstr "RMA 确认后自动发送通知邮件。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
-msgid ""
-"When the RMA is receive, allow to finsish it manually choosing a "
-"finalization reason."
-msgstr ""
+msgid "When the RMA is receive, allow to finsish it manually choosing a finalization reason."
+msgstr "RMA 收货后，允许选择结案原因手动完成。"
 
 #. module: rma
 #: model_terms:ir.ui.view,arch_db:rma.res_config_settings_view_form
-msgid ""
-"When the RMA products are received, send an automatic information email."
-msgstr ""
+msgid "When the RMA products are received, send an automatic information email."
+msgstr "RMA 产品收货后自动发送通知邮件。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_company__send_rma_receipt_confirmation
 #: model:ir.model.fields,help:rma.field_res_config_settings__send_rma_receipt_confirmation
-msgid ""
-"When the RMA receipt is confirmed, send a confirmation email to the customer."
-msgstr ""
+msgid "When the RMA receipt is confirmed, send a confirmation email to the customer."
+msgstr "RMA 收货确认后向客户发送确认邮件。"
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_company__send_rma_confirmation
 #: model:ir.model.fields,help:rma.field_res_config_settings__send_rma_confirmation
-msgid ""
-"When the delivery is confirmed, send a confirmation email to the customer."
-msgstr ""
+msgid "When the delivery is confirmed, send a confirmation email to the customer."
+msgstr "发货确认后向客户发送确认邮件。"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/models/rma.py:0
 #, python-format
 msgid "You cannot delete RMAs that are not in draft state"
-msgstr ""
+msgstr "无法删除非草稿状态的 RMA"
 
 #. module: rma
 #. odoo-python
 #: code:addons/rma/wizard/stock_picking_return.py:0
 #, python-format
-msgid ""
-"You must specify the 'Customer' in the 'Stock Picking' from which RMAs will "
-"be created"
-msgstr ""
+msgid "You must specify the 'Customer' in the 'Stock Picking' from which RMAs will be created"
+msgstr "必须在“库存调拨”中指定“客户”，RMA 将据此创建"
 
 #. module: rma
 #: model:res.groups,comment:rma.rma_group_user_all
-msgid ""
-"the user will have access to all records of everyone in the RMA application."
-msgstr ""
+msgid "the user will have access to all records of everyone in the RMA application."
+msgstr "该用户可访问 RMA 应用中所有人的全部记录。"
 
 #. module: rma
 #: model:res.groups,comment:rma.rma_group_user_own
 msgid "the user will have access to his own data in the RMA application."
-msgstr ""
+msgstr "该用户只能访问自己在 RMA 应用中的数据。"
 
 #. module: rma
 #: model:res.groups,comment:rma.rma_group_manager
-msgid ""
-"the user will have an access to the RMA configuration as well as statistic "
-"reports."
-msgstr ""
+msgid "the user will have an access to the RMA configuration as well as statistic reports."
+msgstr "该用户可访问 RMA 配置及统计报表。"
 
 #. module: rma
 #: model:mail.template,subject:rma.mail_template_rma_notification
 msgid "{{object.company_id.name}} RMA (Ref {{object.name or 'n/a' }})"
-msgstr ""
+msgstr "{{object.company_id.name}} RMA（参考号 {{object.name or 'n/a' }}）"
 
 #. module: rma
 #: model:mail.template,subject:rma.mail_template_rma_receipt_notification
-msgid ""
-"{{object.company_id.name}} RMA (Ref {{object.name or 'n/a' }}) products "
-"received"
-msgstr ""
+msgid "{{object.company_id.name}} RMA (Ref {{object.name or 'n/a' }}) products received"
+msgstr "{{object.company_id.name}} RMA（参考号 {{object.name or 'n/a' }}）产品已收货"
 
 #. module: rma
 #: model:mail.template,subject:rma.mail_template_rma_draft_notification
-msgid ""
-"{{object.company_id.name}} Your RMA has been succesfully created (Ref "
-"{{object.name or 'n/a' }})"
-msgstr ""
+msgid "{{object.company_id.name}} Your RMA has been succesfully created (Ref {{object.name or 'n/a' }})"
+msgstr "{{object.company_id.name}} 您的 RMA 已成功创建（参考号 {{object.name or 'n/a' }}）"
