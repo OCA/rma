@@ -77,6 +77,7 @@ Contributors
 - `APSL-Nagarro <https://apsl.tech>`__:
 
   - Antoni Marroig amarroig@apsl.net
+- Maxhe2014 286522352@qq.com
 
 Maintainers
 -----------
