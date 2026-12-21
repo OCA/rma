@@ -1,0 +1,401 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* rma_batch
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Chinese (Simplified)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_needaction
+msgid "Action Needed"
+msgstr "所需操作"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_ids
+msgid "Activities"
+msgstr "活动"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "活动异常标示"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_state
+msgid "Activity State"
+msgstr "活动状态"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "活动类型图标"
+
+#. module: rma_batch
+#. odoo-python
+#: code:addons/rma_batch/models/rma.py:0
+#, python-format
+msgid "All RMAs in a batch must belong to the same partner"
+msgstr "批次中的所有 RMA 必须属于同一客户"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_attachment_count
+msgid "Attachment Count"
+msgstr "附件计数"
+
+#. module: rma_batch
+#: model:ir.actions.act_window,name:rma_batch.rma_batch_act_window
+#: model:ir.ui.menu,name:rma_batch.rma_batch_menu
+msgid "Batches"
+msgstr "RMA批次"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "Cancel"
+msgstr "取消"
+
+#. module: rma_batch
+#: model:ir.model.fields.selection,name:rma_batch.selection__rma_batch__state__cancelled
+msgid "Cancelled"
+msgstr "已取消"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "Confirm"
+msgstr "确认"
+
+#. module: rma_batch
+#: model:ir.model.fields.selection,name:rma_batch.selection__rma_batch__state__confirmed
+msgid "Confirmed"
+msgstr "已确认"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__count_rma
+msgid "Count Rma"
+msgstr "RMA 数量"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__create_date
+msgid "Created on"
+msgstr "创建日期"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma__partner_id
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__partner_id
+msgid "Customer"
+msgstr "客户"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__date
+msgid "Date"
+msgstr "日期"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__location_id
+msgid "Default RMA location that will be propagated to RMA order lines"
+msgstr "将传播到 RMA 明细行的默认 RMA 库位"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: rma_batch
+#: model:ir.model.fields.selection,name:rma_batch.selection__rma_batch__state__draft
+msgid "Draft"
+msgstr "草稿"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_follower_ids
+msgid "Followers"
+msgstr "关注者"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "关注者（合作伙伴）"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Font Awesome图标，例如：fa-tasks"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__has_message
+msgid "Has Message"
+msgstr "有消息"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__id
+msgid "ID"
+msgstr "ID"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_exception_icon
+msgid "Icon"
+msgstr "图标"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "指示异常活动的图标。"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "如果勾选此项，则需要查看新消息。"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__message_has_error
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "如果勾选此项， 某些消息将出现发送错误。"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__partner_invoice_id
+msgid "Invoice Address"
+msgstr "发票地址"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_is_follower
+msgid "Is Follower"
+msgstr "是关注者"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__write_date
+msgid "Last Updated on"
+msgstr "上次更新日期"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__location_id
+msgid "Location"
+msgstr "位置"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "Mark as Ready"
+msgstr "标记为就绪"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_has_error
+msgid "Message Delivery error"
+msgstr "消息发送错误"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_ids
+msgid "Messages"
+msgstr "消息"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "我的活动截止时间"
+
+#. module: rma_batch
+#. odoo-python
+#: code:addons/rma_batch/models/rma_batch.py:0
+#: code:addons/rma_batch/models/rma_batch.py:0
+#: code:addons/rma_batch/models/rma_batch.py:0
+#, python-format
+msgid "New"
+msgstr "创建"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "下一活动截止日期"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_summary
+msgid "Next Activity Summary"
+msgstr "下一活动摘要"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_type_id
+msgid "Next Activity Type"
+msgstr "下一活动类型"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_needaction_counter
+msgid "Number of Actions"
+msgstr "操作数量"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_has_error_counter
+msgid "Number of errors"
+msgstr "错误数量"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "需要采取行动的消息数量"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "发送错误的消息的数量"
+
+#. module: rma_batch
+#. odoo-python
+#: code:addons/rma_batch/models/rma_batch.py:0
+#: model:ir.model,name:rma_batch.model_rma
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__rma_ids
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+#, python-format
+msgid "RMA"
+msgstr "RMA"
+
+#. module: rma_batch
+#: model:ir.model,name:rma_batch.model_rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma__batch_id
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "RMA Batch"
+msgstr "RMA 批次"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__team_id
+msgid "RMA team"
+msgstr "RMA 团队"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "RMA(s)"
+msgstr "RMA"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__rating_ids
+msgid "Ratings"
+msgstr "点评"
+
+#. module: rma_batch
+#: model:ir.model.fields.selection,name:rma_batch.selection__rma_batch__state__ready
+msgid "Ready"
+msgstr "就绪"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__name
+msgid "Reference"
+msgstr "参考"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__partner_invoice_id
+msgid "Refund address for current RMA."
+msgstr "当前 RMA 的退款地址。"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__state
+msgid "Represents the preparation and validation progress of the RMA batch:\n- Draft: RMAs are being prepared\n- Manual Treatment: One or more RMAs require manual matching\n- Ready: All RMAs are completed and batch is ready to be confirmed\n- Confirmed: The batch is validated and all RMAs are confirmed\n- Cancelled: The batch is cancelled"
+msgstr "表示 RMA 批次的准备与验证进度：\n- 草稿：正在准备 RMA\n- 人工处理：一条或多条 RMA 需要人工匹配\n- 就绪：所有 RMA 已完成，批次可确认\n- 已确认：批次已验证，所有 RMA 均已确认\n- 已取消：批次已取消"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma__operation_id
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__operation_id
+msgid "Requested operation"
+msgstr "请求的操作类型"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma__user_id
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__user_id
+msgid "Responsible"
+msgstr "负责人"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__activity_user_id
+msgid "Responsible User"
+msgstr "责任用户"
+
+#. module: rma_batch
+#: model:ir.model,name:rma_batch.model_stock_return_picking
+msgid "Return Picking"
+msgstr "退回领料"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "短信发送错误"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "Set to Draft"
+msgstr "设置为草稿"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__partner_shipping_id
+msgid "Shipping Address"
+msgstr "交货地址"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__partner_shipping_id
+msgid "Shipping address for current RMA."
+msgstr "当前 RMA 的收货地址。"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "Show RMA"
+msgstr "查看 RMA"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__state
+msgid "Status"
+msgstr "状态"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__activity_state
+msgid "Status based on activities\nOverdue: Due date is already passed\nToday: Activity date is today\nPlanned: Future activities."
+msgstr "基于活动的状态\n逾期：超出到期日期\n今天：活动日期是今天\n计划：未来活动。"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma__tag_ids
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__tag_ids
+msgid "Tags"
+msgstr "标签"
+
+#. module: rma_batch
+#: model_terms:ir.ui.view,arch_db:rma_batch.rma_batch_form_view
+msgid "Tags..."
+msgstr "标签..."
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "记录中异常活动的类型。"
+
+#. module: rma_batch
+#: model:ir.model.fields,field_description:rma_batch.field_rma_batch__website_message_ids
+msgid "Website Messages"
+msgstr "网站消息"
+
+#. module: rma_batch
+#: model:ir.model.fields,help:rma_batch.field_rma_batch__website_message_ids
+msgid "Website communication history"
+msgstr "网站沟通记录"
+
+#. module: rma_batch
+#. odoo-python
+#: code:addons/rma_batch/models/rma_batch.py:0
+#, python-format
+msgid "You cannot delete RMAs that are not in draft state"
+msgstr "无法删除非草稿状态的 RMA"
