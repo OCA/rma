@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-25 15:47+0000\n"
+"PO-Revision-Date: 2026-12-21 13:47+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -599,6 +599,10 @@ msgid ""
 "The reason and a note can also be set on any RMA that is not in draft or "
 "locked."
 msgstr ""
+"È possibile completare manualmente le pratiche RMA ricevute selezionando una "
+"motivazione per la chiusura. Tale motivazione, insieme a una nota, può "
+"essere aggiunta a qualsiasi pratica RMA che non si trovi nello stato di "
+"bozza o di blocco."
 
 #. module: rma
 #: model:ir.model.fields,help:rma.field_res_config_settings__group_rma_manual_finalization
@@ -1119,12 +1123,12 @@ msgstr "Estratto da"
 #. module: rma
 #: model:ir.model.fields,help:rma.field_rma__finalization_note
 msgid "Final observation about how the RMA was resolved."
-msgstr ""
+msgstr "Osservazione conclusiva su come è stata gestita la RMA."
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__finalization_note
 msgid "Finalization Note"
-msgstr ""
+msgstr "Nota di finalizzazione"
 
 #. module: rma
 #: model:ir.model.fields,field_description:rma.field_rma__finalization_id
