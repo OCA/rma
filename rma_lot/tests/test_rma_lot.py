@@ -101,3 +101,34 @@ class TestRMALot(TransactionCase):
         self.assertEqual(rma_form.product_id, self.product)
         rma_form.product_id = self.env.ref("product.product_product_4")
         self.assertFalse(rma_form.lot_id)
+
+    def test_lot_kept_when_move_linked(self):
+        """Linking a delivery move recomputes the product with the same value;
+        the lot selected on the RMA must be preserved."""
+        partner = self.env["res.partner"].create({"name": "Customer"})
+        rma = self.env["rma"].create(
+            {
+                "partner_id": partner.id,
+                "product_id": self.product.id,
+                "lot_id": self.lot_1.id,
+                "product_uom_qty": 1,
+                "product_uom": self.product.uom_id.id,
+            }
+        )
+        self.assertEqual(rma.lot_id, self.lot_1)
+        rma.write({"move_id": self.picking.move_ids.id})
+        self.assertEqual(rma.lot_id, self.lot_1)
+
+    def test_delivery_procurement_restricts_the_lot(self):
+        """The lot of the RMA must be carried to the outgoing move."""
+        rma = self.env["rma"].create(
+            {
+                "partner_id": self.env["res.partner"].create({"name": "C"}).id,
+                "product_id": self.product.id,
+                "lot_id": self.lot_1.id,
+                "product_uom_qty": 1,
+                "product_uom": self.product.uom_id.id,
+            }
+        )
+        vals = rma._prepare_delivery_procurement_vals()
+        self.assertEqual(vals["restrict_lot_id"], self.lot_1.id)

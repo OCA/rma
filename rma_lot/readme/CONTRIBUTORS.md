@@ -2,3 +2,4 @@
 - Souheil Bejaoui - ACSONE SA/NV <souheil.bejaoui@acsone.eu>
 - [APSL-Nagarro](<https://apsl.tech>):
   - Antoni Marroig <amarroig@apsl.net>
+- Maxhe2014 <286522352@qq.com>
