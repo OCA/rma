@@ -37,6 +37,24 @@ class Rma(models.Model):
         )
         return [("id", "child_of", rma_loc.ids)]
 
+    @api.model
+    def default_get(self, fields_list):
+        """Map the namespaced context key used by the ``rma.operation`` actions.
+
+        Those actions used to prefill themselves with ``default_operation_id``.
+        A ``default_<field>`` context key is applied by the ORM to every record
+        created while the context stays active, and ``stock.move`` (mrp) also
+        has an ``operation_id`` field, so the delivery/return moves were created
+        with the RMA operation id and the insert failed on
+        ``stock_move_operation_id_fkey`` (that value points to
+        ``mrp.routing.workcenter``).
+        """
+        res = super().default_get(fields_list)
+        operation_id = self.env.context.get("default_rma_operation_id")
+        if operation_id and "operation_id" in fields_list:
+            res["operation_id"] = operation_id
+        return res
+
     # General fields
     sent = fields.Boolean()
     name = fields.Char(
@@ -248,6 +266,12 @@ class Rma(models.Model):
     can_be_locked = fields.Boolean(
         compute="_compute_can_be_locked",
     )
+    state_before_lock = fields.Selection(
+        selection="_selection_state_before_lock",
+        help="State the RMA had before being locked, restored when unlocked.",
+        copy=False,
+        readonly=True,
+    )
     can_be_finished = fields.Boolean(
         compute="_compute_can_be_finished",
     )
@@ -429,6 +453,7 @@ class Rma(models.Model):
 
     @api.depends(
         "state",
+        "operation_id.action_create_refund",
     )
     def _compute_can_be_refunded(self):
         """Compute 'can_be_refunded'. This field controls the visibility
@@ -986,12 +1011,25 @@ class Rma(models.Model):
 
     def action_lock(self):
         """Invoked when 'Lock' button in rma form view is clicked."""
-        self.filtered("can_be_locked").write({"state": "locked"})
+        for rma in self.filtered("can_be_locked"):
+            rma.write({"state_before_lock": rma.state, "state": "locked"})
 
     def action_unlock(self):
         """Invoked when 'Unlock' button in rma form view is clicked."""
-        locked_rma = self.filtered(lambda r: r.state == "locked")
-        locked_rma.write({"state": "received"})
+        for rma in self.filtered(lambda r: r.state == "locked"):
+            # Restore the state the RMA had before being locked instead of
+            # falling back to "received", which loses the progress of the RMA
+            # (e.g. a return waiting to be delivered never becomes "returned").
+            rma.write(
+                {
+                    "state": rma.state_before_lock or "received",
+                    "state_before_lock": False,
+                }
+            )
+
+    @api.model
+    def _selection_state_before_lock(self):
+        return self._fields["state"].selection
 
     def action_preview(self):
         """Invoked when 'Preview' button in rma form view is clicked."""

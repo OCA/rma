@@ -123,6 +123,104 @@
             </tree>
         </field>
     </record>
+    <record id="rma_view_kanban" model="ir.ui.view">
+        <field name="name">rma.view.kanban</field>
+        <field name="model">rma</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_mobile" sample="1" quick_create="false">
+                <field name="name" />
+                <field name="partner_id" />
+                <field name="product_id" />
+                <field name="product_uom_qty" />
+                <field name="product_uom" groups="uom.group_uom" />
+                <field name="origin" />
+                <field name="date" />
+                <field name="state" />
+                <field name="priority" />
+                <field name="user_id" />
+                <field name="tag_ids" />
+                <field name="activity_state" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <progressbar
+                    field="activity_state"
+                    colors='{"planned": "success", "today": "warning", "overdue": "danger"}'
+                />
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <div class="o_kanban_record_top mb8">
+                                <div class="o_kanban_record_headings">
+                                    <strong class="o_kanban_record_title">
+                                        <field name="name" />
+                                    </strong>
+                                </div>
+                                <field
+                                    name="state"
+                                    widget="label_selection"
+                                    options="{'classes': {'draft': 'default', 'confirmed': 'info', 'received': 'success', 'waiting_return': 'warning', 'waiting_replacement': 'warning', 'refunded': 'success', 'returned': 'success', 'replaced': 'success', 'finished': 'success', 'locked': 'default', 'cancelled': 'danger'}}"
+                                />
+                            </div>
+                            <div class="o_kanban_record_body text-muted">
+                                <div name="rma_kanban_partner">
+                                    <field name="partner_id" />
+                                </div>
+                                <div name="rma_kanban_product">
+                                    <span class="text-body">
+                                        <field name="product_id" />
+                                    </span>
+                                    <span>
+                                        x <field name="product_uom_qty" />
+                                        <field name="product_uom" />
+                                    </span>
+                                </div>
+                                <div
+                                    name="rma_kanban_origin"
+                                    t-if="record.origin.value"
+                                >
+                                    <i
+                                        class="fa fa-file-text-o me-1"
+                                        title="Source Document"
+                                    />
+                                    <field name="origin" />
+                                </div>
+                                <div name="rma_kanban_tags" t-if="record.tag_ids.value">
+                                    <field
+                                        name="tag_ids"
+                                        widget="many2many_tags"
+                                        options="{'color_field': 'color', 'no_create_edit': True}"
+                                    />
+                                </div>
+                            </div>
+                            <div class="o_kanban_record_bottom mt-2">
+                                <div class="oe_kanban_bottom_left">
+                                    <field name="priority" widget="priority" />
+                                    <field
+                                        name="activity_ids"
+                                        widget="kanban_activity"
+                                    />
+                                </div>
+                                <div class="oe_kanban_bottom_right">
+                                    <span class="text-muted me-2">
+                                        <i class="fa fa-calendar me-1" title="Date" />
+                                        <field
+                                            name="date"
+                                            widget="datetime"
+                                            options="{'show_time': False}"
+                                        />
+                                    </span>
+                                    <field
+                                        name="user_id"
+                                        widget="many2one_avatar_user"
+                                        invisible="not user_id"
+                                    />
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
     <record id="rma_view_form" model="ir.ui.view">
         <field name="name">rma.view.form</field>
         <field name="model">rma</field>
@@ -480,7 +578,8 @@
     <record id="rma_action" model="ir.actions.act_window">
         <field name="name">RMA</field>
         <field name="res_model">rma</field>
-        <field name="view_mode">tree,form,pivot,calendar,activity</field>
+        <field name="view_mode">tree,kanban,form,pivot,calendar,activity</field>
+        <field name="mobile_view_mode">kanban</field>
         <field name="context">{}</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">
@@ -499,7 +598,7 @@
             <field name="view_mode">form</field>
             <field name="context">{
                     'search_operation_id': [active_id],
-                    'default_operation_id': active_id,
+                    'default_rma_operation_id': active_id,
             }
             </field>
         </record>

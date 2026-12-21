@@ -12,9 +12,25 @@ class StockPicking(models.Model):
         compute="_compute_rma_count",
     )
 
+    def _get_related_rmas(self):
+        """Return every RMA linked to this picking.
+
+        A picking can be related to RMAs in three ways, depending on its type:
+
+        * ``rma_ids``: RMAs whose origin move is one of its moves (delivery).
+        * ``rma_receiver_ids``: RMAs received by one of its moves (RMA/IN).
+        * ``rma_id``: RMA that generated one of its moves (RMA/OUT).
+        """
+        self.ensure_one()
+        return (
+            self.move_ids.rma_ids
+            | self.move_ids.rma_receiver_ids
+            | self.move_ids.rma_id
+        )
+
     def _compute_rma_count(self):
         for rec in self:
-            rec.rma_count = len(rec.move_ids.mapped("rma_ids"))
+            rec.rma_count = len(rec._get_related_rmas())
 
     def copy(self, default=None):
         self.ensure_one()
@@ -31,7 +47,7 @@ class StockPicking(models.Model):
     def action_view_rma(self):
         self.ensure_one()
         action = self.env["ir.actions.act_window"]._for_xml_id("rma.rma_action")
-        rma = self.move_ids.rma_ids
+        rma = self._get_related_rmas()
         if len(rma) == 1:
             action.update(
                 res_id=rma.id,
