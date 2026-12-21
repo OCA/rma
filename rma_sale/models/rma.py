@@ -40,10 +40,10 @@ class Rma(models.Model):
         comodel_name="product.product",
         compute="_compute_allowed_product_ids",
     )
-    product_id = fields.Many2one(
-        domain="order_id and [('id', 'in', allowed_product_ids)] or "
-        "[('type', 'in', ['consu', 'product'])]"
-    )
+    # The product domain references order_id/allowed_product_ids and is set
+    # on the views instead of the model field: a model-level domain makes
+    # Odoo reject any view showing product_id without those fields (e.g.
+    # the RMA batch view), which breaks rma_batch installs.
     # Add index to this field, as we perform a search on it
     refund_id = fields.Many2one(index=True)
 
@@ -86,8 +86,18 @@ class Rma(models.Model):
 
     @api.depends("partner_id")
     def _compute_order_id(self):
-        """Empty sales order when changing partner."""
-        self.order_id = False
+        """Empty sales order when the customer actually changes.
+
+        The partner may be recomputed with the same value (e.g. when save or
+        confirm writes it back), so only drop the order when it does not belong
+        to the current customer anymore.
+        """
+        for rec in self:
+            if rec.order_id and (
+                rec.order_id.partner_id.commercial_partner_id
+                != rec.partner_id.commercial_partner_id
+            ):
+                rec.order_id = False
 
     @api.onchange("order_id")
     def _onchange_order_id(self):
